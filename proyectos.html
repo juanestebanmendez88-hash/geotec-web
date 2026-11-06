@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos | GEOTEC Ingeniería · Consultoría ambiental en Colombia</title>
+<meta name="description" content="Casos de éxito de GEOTEC Ingeniería en licenciamiento, cumplimiento y cierre, con indicadores verificables y sin nombres de clientes. Acceso a la biblioteca completa de proyectos.">
+<link rel="canonical" href="https://www.geotecingenieria.com/proyectos">
+<meta name="theme-color" content="#1A1C17">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="GEOTEC Ingeniería">
+<meta property="og:title" content="Proyectos | GEOTEC Ingeniería">
+<meta property="og:description" content="Casos de éxito con indicadores verificables en todo el ciclo de vida de los proyectos.">
+<meta property="og:image" content="assets/img/og-geotec.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="assets/img/favicons/apple-touch-icon.png">
+
+<!-- Página interna: sin preámbulo (el isotipo de entrada solo va en el Inicio). -->
+<script>document.documentElement.classList.add('js', 'sin-intro');</script>
+
+<!-- Google Tag Manager: la web actual usa el contenedor GTM-MBZMQ6ST. Se activa al publicar (no en el prototipo). -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/proyectos.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.geotecingenieria.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Proyectos", "item": "https://www.geotecingenieria.com/proyectos" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ================= Navegación (la misma de todo el sitio; aquí "Proyectos" es la página actual) ================= -->
+<header class="site-nav" data-nav>
+  <nav class="nav wrap" aria-label="Principal">
+    <a class="logo" href="index.html" aria-label="GEOTEC Ingeniería Ltda., ir al inicio">
+      <span class="logo__set logo__set--blanco" aria-hidden="true">
+        <img class="logo__iso" src="assets/img/iso-blanco.png" width="77" height="99" alt="">
+        <img class="logo__word" src="assets/img/word-blanco.png" width="419" height="101" alt="">
+      </span>
+      <span class="logo__set logo__set--gris" aria-hidden="true">
+        <img class="logo__iso" src="assets/img/iso-gris.png" width="77" height="99" alt="">
+        <img class="logo__word" src="assets/img/word-gris.png" width="420" height="100" alt="">
+      </span>
+    </a>
+    <ul class="nav__links" id="menu-principal">
+      <li><a href="index.html" data-nav-link>Nosotros</a></li>
+      <li><a href="servicios.html" data-nav-link>Servicios</a></li>
+      <li><a href="proyectos.html" data-nav-link aria-current="page">Proyectos</a></li>
+      <li><a href="novedades.html" data-nav-link>Novedades y eventos</a></li>
+      <li class="nav__only-mobile"><a href="contacto.html" data-nav-link>Contacto</a></li>
+    </ul>
+    <a class="btn btn--signal btn--sm nav__cta" href="contacto.html">Contacto</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+  </nav>
+</header>
+
+<main id="contenido" class="pg">
+
+<!-- ================= 1. Cabecera: presentación + acceso a la biblioteca completa ================= -->
+<section class="pg-hero" aria-labelledby="pg-title">
+  <div class="wrap pj-hero__grid">
+    <div>
+      <nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Proyectos</span></nav>
+      <h1 class="pg-hero__t" id="pg-title" data-reveal>Proyectos que respaldan nuestra trayectoria</h1>
+      <p class="pg-hero__s" data-reveal style="--d:120ms">Casos de éxito con indicadores verificables en hidrocarburos, minería, energías alternativas e infraestructura. Por confidencialidad, no nombramos a los clientes ni las áreas de operación.</p>
+    </div>
+    <!-- Enlace a la biblioteca completa: la dirección está por definir (data-soon muestra el aviso). -->
+    <aside class="biblio" data-reveal style="--d:200ms" aria-labelledby="biblio-t">
+      <p class="biblio__k">Biblioteca de proyectos</p>
+      <h2 class="biblio__t" id="biblio-t">Todo nuestro portafolio, en un solo lugar</h2>
+      <p class="biblio__p">Consulte la biblioteca completa de proyectos de GEOTEC, por etapa del ciclo de vida y línea de servicio.</p>
+      <a class="btn btn--signal" href="#" data-soon="La biblioteca completa de proyectos está por publicar.">Ver la biblioteca completa <span class="arrow" aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= 2. Casos de éxito en carrusel (Corporate Book pp. 15-17, sin cliente ni campo; fotos de GEOTEC)
+     Una diapositiva por caso; avanza sola cada 8 s (JS de carruseles en main.js, controles .carr-* en main.css). ================= -->
+<section class="sec" id="casos" aria-labelledby="casos-title">
+  <div class="wrap" data-carrusel data-intervalo="8000">
+    <div class="casos__head">
+      <header class="sec__head">
+        <p class="eyebrow" data-reveal>Casos de éxito</p>
+        <h2 class="h2" id="casos-title" data-reveal style="--d:80ms">Resultados que se pueden verificar.</h2>
+        <p class="sec__sub" data-reveal style="--d:160ms">Cada caso resume el desafío, nuestra intervención y el resultado, con el indicador que lo respalda.</p>
+      </header>
+      <div class="carr-ctrl">
+        <p class="carr-n" aria-hidden="true" data-carrusel-n>01 / 03</p>
+        <button class="carr-btn" type="button" data-carrusel-prev aria-label="Caso anterior"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+        <button class="carr-btn carr-btn--pausa" type="button" data-carrusel-pausa aria-pressed="false" aria-label="Pausar el carrusel">
+          <svg class="i-pausa" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+          <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg>
+        </button>
+        <button class="carr-btn" type="button" data-carrusel-next aria-label="Caso siguiente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+      </div>
+    </div>
+    <span class="carr-barra casos__barra" data-carrusel-barra aria-hidden="true"><i></i></span>
+
+    <div class="carr-pista casos" data-carrusel-pista tabindex="0" role="region" aria-label="Casos de éxito: desplace para ver más" data-reveal style="--d:120ms">
+      <article class="caso" data-carrusel-item aria-labelledby="caso1-t">
+        <figure class="caso__media">
+          <img src="assets/img/cartografia-770.webp" width="770" height="473" decoding="async" style="object-position:55% 45%" alt="Profesionales con chaleco salvavidas revisan un mapa durante un ejercicio de cartografía participativa.">
+          <figcaption class="caso__kpi">
+            <span class="caso__etapa">Viabilizar</span>
+            <span class="caso__num" data-count="2">2</span>
+            <span class="caso__kpi-t">licencias ambientales para exploración costa afuera</span>
+          </figcaption>
+        </figure>
+        <div class="caso__body">
+          <p class="caso__meta"><span>Estudios ambientales</span><span>Hidrocarburos</span></p>
+          <h3 class="caso__t" id="caso1-t">Licenciamiento ambiental de exploración costa afuera</h3>
+          <dl class="caso__dir">
+            <div><dt>El desafío</dt><dd>Una operadora de hidrocarburos necesitaba las licencias ambientales para la perforación exploratoria marina en dos bloques y cumplir los compromisos contractuales adquiridos con la Agencia Nacional de Hidrocarburos.</dd></div>
+            <div><dt>Nuestra intervención</dt><dd>Elaboramos los Estudios de Impacto Ambiental según los términos de referencia de la autoridad, con información primaria y secundaria, modelación de posibles derrames y socialización con comunidades costeras de pesca y turismo. También atendimos la información adicional que solicitó la autoridad.</dd></div>
+            <div><dt>El resultado</dt><dd>La autoridad ambiental otorgó las dos licencias.</dd></div>
+          </dl>
+          <p class="caso__valor"><span>Valor para el cliente</span>Habilitación ambiental de la etapa exploratoria y respaldo al cumplimiento de los compromisos contractuales.</p>
+        </div>
+      </article>
+
+      <article class="caso" data-carrusel-item aria-labelledby="caso2-t">
+        <figure class="caso__media">
+          <img src="assets/img/equipo-campo-1200.webp" width="1200" height="556" loading="lazy" decoding="async" style="object-position:40% 50%" alt="Profesionales de GEOTEC con casco revisan documentos en una locación de campo.">
+          <figcaption class="caso__kpi">
+            <span class="caso__etapa">Acompañar</span>
+            <span class="caso__num" data-count="105">105</span>
+            <span class="caso__kpi-t">requerimientos de la ANLA cerrados</span>
+          </figcaption>
+        </figure>
+        <div class="caso__body">
+          <p class="caso__meta"><span>Seguimiento y cumplimiento</span><span>Hidrocarburos</span></p>
+          <h3 class="caso__t" id="caso2-t">Gestión del riesgo en una operación de alta complejidad</h3>
+          <dl class="caso__dir">
+            <div><dt>El desafío</dt><dd>La operación de tres campos estaba distribuida en 71 expedientes ambientales, y la ANLA había formulado 105 requerimientos sobre los planes de gestión del riesgo (PGR) y de emergencias y contingencias (PEC) en 67 de ellos.</dd></div>
+            <div><dt>Nuestra intervención</dt><dd>Un equipo interdisciplinario analizó y tipificó los requerimientos y estructuró un PGR integral para los tres campos y los instrumentos de cada proyecto licenciado, con mesas técnicas, unificación de criterios, actualización cartográfica y material de socialización.</dd></div>
+            <div><dt>El resultado</dt><dd>Los 105 requerimientos se cerraron sin solicitudes posteriores de información adicional ni ajustes técnicos.</dd></div>
+          </dl>
+          <p class="caso__valor"><span>Valor para el cliente</span>Cumplimiento regulatorio fortalecido y gestión del riesgo consolidada en una operación de alta complejidad.</p>
+        </div>
+      </article>
+
+      <article class="caso" data-carrusel-item aria-labelledby="caso3-t">
+        <figure class="caso__media">
+          <img src="assets/img/geotextil-770.webp" width="770" height="473" loading="lazy" decoding="async" style="object-position:50% 50%" alt="Trabajadores instalan geoceldas para estabilizar y restaurar el suelo de un área intervenida.">
+          <figcaption class="caso__kpi">
+            <span class="caso__etapa">Cerrar</span>
+            <span class="caso__num" data-count="800" data-prefix="+">+800</span>
+            <span class="caso__kpi-t">cargas sísmicas intervenidas</span>
+          </figcaption>
+        </figure>
+        <div class="caso__body">
+          <p class="caso__meta"><span>Abandono y desmantelamiento</span><span>Hidrocarburos</span></p>
+          <h3 class="caso__t" id="caso3-t">Saneamiento de un pasivo sísmico</h3>
+          <dl class="caso__dir">
+            <div><dt>El desafío</dt><dd>Un proyecto sísmico suspendido dejó más de 800 cargas sin detonar, en un territorio de alta sensibilidad social.</dd></div>
+            <div><dt>Nuestra intervención</dt><dd>Integramos gestión ambiental, social, HSE, civil y de manejo seguro de explosivos para evaluar, intervenir y restaurar cada punto.</dd></div>
+            <div><dt>El resultado</dt><dd>Pasivo saneado sin remanentes, cero PQR y ejecución dentro del tiempo y el presupuesto.</dd></div>
+          </dl>
+          <p class="caso__valor"><span>Valor para el cliente</span>Un riesgo operativo y socioambiental reducido con una solución segura, integral y verificable.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ================= 4. Testimonios: espacios por confirmar (no hay testimonios reales todavía; no se inventan) ================= -->
+<section class="sec sec--white" id="testimonios" aria-labelledby="testi-title">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal>Testimonios</p>
+      <h2 class="h2" id="testi-title" data-reveal style="--d:80ms">Lo que dicen nuestros clientes.</h2>
+    </header>
+    <div class="testi__grid">
+      <figure class="testi testi--pendiente" data-reveal>
+        <p class="testi__estado">Por confirmar</p>
+        <blockquote class="testi__q"><p>Espacio para el testimonio de un cliente: una cita breve, de dos o tres líneas, sobre el trabajo con GEOTEC.</p></blockquote>
+        <figcaption class="testi__autor">Cargo · tipo de organización<span>Por ejemplo: gerencia ambiental · operadora de hidrocarburos</span></figcaption>
+      </figure>
+      <figure class="testi testi--pendiente" data-reveal style="--d:100ms">
+        <p class="testi__estado">Por confirmar</p>
+        <blockquote class="testi__q"><p>Espacio para el testimonio de un cliente: una cita breve, de dos o tres líneas, sobre el trabajo con GEOTEC.</p></blockquote>
+        <figcaption class="testi__autor">Cargo · tipo de organización<span>Por ejemplo: dirección HSE · empresa minera</span></figcaption>
+      </figure>
+      <figure class="testi testi--pendiente" data-reveal style="--d:200ms">
+        <p class="testi__estado">Por confirmar</p>
+        <blockquote class="testi__q"><p>Espacio para el testimonio de un cliente: una cita breve, de dos o tres líneas, sobre el trabajo con GEOTEC.</p></blockquote>
+        <figcaption class="testi__autor">Cargo · tipo de organización<span>Por ejemplo: coordinación ambiental · entidad pública</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. Cierre ================= -->
+<section class="sec cta-fin" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-fin__card" data-reveal>
+      <p class="eyebrow">Hablemos de su proyecto</p>
+      <h2 class="h2" id="cta-title">¿Su proyecto enfrenta un desafío parecido?</h2>
+      <p class="cta-fin__p">Cuéntenos su situación y le proponemos la ruta técnica, con la experiencia de casos comparables.</p>
+      <div class="ctas">
+        <a class="btn btn--signal" href="contacto.html#escribanos">Escríbanos <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost-dark" href="servicios.html">Ver servicios</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= Pie de página ================= -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="logo logo--footer" href="index.html" aria-label="GEOTEC Ingeniería Ltda., volver al inicio">
+        <img class="logo__iso" src="assets/img/iso-blanco.png" width="77" height="99" alt="">
+        <img class="logo__word" src="assets/img/word-blanco.png" width="419" height="101" alt="">
+      </a>
+      <p class="footer__claim">Ingeniería que convierte complejidad en decisiones confiables.</p>
+      <address class="footer__address">Carrera 15 n.º 92-29, oficina 405 · Bogotá D.C., Colombia<br><a href="mailto:comercial@geotecingenieria.com">comercial@geotecingenieria.com</a> · <a href="tel:+573187070358">+57 318 707 0358</a></address>
+    </div>
+    <nav class="footer__col" aria-label="Mapa del sitio">
+      <p class="footer__k">GEOTEC</p>
+      <ul>
+        <li><a href="index.html">Nosotros</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html" aria-current="page">Proyectos</a></li>
+        <li><a href="novedades.html">Novedades y eventos</a></li><li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="footer__col" aria-label="Políticas">
+      <p class="footer__k">Políticas</p>
+      <ul>
+        <li><a href="docs/politica-integral.pdf" target="_blank" rel="noopener">Política integral</a></li>
+        <li><a href="docs/politica-seguridad-vial.pdf" target="_blank" rel="noopener">Seguridad vial</a></li>
+        <li><a href="docs/politica-no-alcohol-no-drogas.pdf" target="_blank" rel="noopener">No alcohol y no drogas</a></li>
+        <li><a href="docs/politica-desconexion-laboral.pdf" target="_blank" rel="noopener">Desconexión laboral</a></li>
+        <li><a href="docs/mapa-de-procesos.pdf" target="_blank" rel="noopener">Mapa de procesos</a></li>
+      </ul>
+    </nav>
+    <div class="footer__col footer__social">
+      <p class="footer__k">Síganos</p>
+      <ul class="footer__qr">
+        <li>
+          <a href="https://www.linkedin.com/company/geotec-ingenieria-ltda/" target="_blank" rel="noopener">
+            <img src="assets/img/redes/qr-linkedin.png" width="96" height="96" loading="lazy" alt="Código QR del LinkedIn de GEOTEC Ingeniería">
+            <span>LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/geotecingenieria/" target="_blank" rel="noopener">
+            <img src="assets/img/redes/qr-instagram.png" width="96" height="96" loading="lazy" alt="Código QR del Instagram @geotecingenieria">
+            <span>Instagram</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>ISO 9001 · ISO 14001 · ISO 45001 · Certificación LL-C</p>
+    <p>© 2026 GEOTEC Ingeniería Ltda. Todos los derechos reservados.</p>
+    <p>Soluciones hoy. Futuro sostenible.</p>
+  </div>
+</footer>
+
+<!-- ================= Contacto flotante (WhatsApp / correo) ================= -->
+<div class="fab" data-fab>
+  <div class="fab__menu" id="fab-menu" hidden>
+    <a class="fab__item" href="#" data-whatsapp aria-disabled="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.6 13l-.3-.2-2.4.6.6-2.3-.2-.4A7 7 0 0 1 12 5zm-2.9 3.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.4-.4-.4-.6-.4h-.5z"/></svg>
+      <span>WhatsApp<small>Número por confirmar</small></span>
+    </a>
+    <a class="fab__item" href="mailto:comercial@geotecingenieria.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.1 8-5.1V7H4zm16 2.8-7.5 4.8a1 1 0 0 1-1 0L4 9.8V17h16V9.8z"/></svg>
+      <span>Correo<small>comercial@geotecingenieria.com</small></span>
+    </a>
+  </div>
+  <button class="fab__btn" type="button" aria-expanded="false" aria-controls="fab-menu" aria-label="Contactar a GEOTEC por WhatsApp o correo">
+    <svg class="fab__i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4.4 3.3A1 1 0 0 1 3 20.5V6a2 2 0 0 1 1-2zm3 6.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg>
+    <svg class="fab__i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4L12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
+  </button>
+</div>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+/* =====================================================================
+   GEOTEC Ingeniería · Contacto
+   Estilos propios de contacto.html. Se carga después de main.css y usa sus
+   tokens (colores, tipografía, radios, sombras, curvas de movimiento).
+   La cabecera oscura (.pg-hero, .migas) es común y vive en main.css.
+   ===================================================================== */
+/* cuánto baja el formulario de la cabecera sobre la sección siguiente */
+:root{--cuelga:clamp(56px,8vw,120px)}
+
+/* =====================================================================
+   1. Cabecera: texto y canales a la izquierda; el formulario a la derecha
+   ===================================================================== */
+/* el formulario sobresale de la banda: aquí la banda no recorta. Sin aire abajo: el aire lo pone la columna
+   de texto en escritorio, así el formulario cuelga exactamente --cuelga */
+.cx-hero{z-index:2;overflow:visible;padding-bottom:0}
+.cx-hero::after{top:0;right:0;width:100%;height:100%;aspect-ratio:auto;background:radial-gradient(55% 75% at 92% 0%,rgb(253 208 0 / .08),rgb(253 208 0 / 0))}
+.cx-hero__grid{display:grid;gap:clamp(32px,4vw,40px)}
+.cx-hero .pg-hero__t{font-size:clamp(38px,4.2vw,58px);max-width:14ch}
+
+.canales{max-width:520px;margin-top:clamp(28px,3.5vw,40px);border-top:1px solid rgb(243 242 234 / .16)}
+.canal{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px;padding:14px 0;border-bottom:1px solid rgb(243 242 234 / .16)}
+.canal__k{font:500 12px/1.5 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--niebla)}
+.canal__v{grid-column:1;font-size:clamp(17px,1.4vw,19px);line-height:1.4;color:var(--hueso);overflow-wrap:anywhere}
+.canal__v,.canal__v a{text-decoration:none}
+a.canal__v:hover,.canal__v a:hover{text-decoration:underline;text-decoration-color:var(--amarillo);text-decoration-thickness:2px;text-underline-offset:5px}
+.canal__act{grid-column:2;grid-row:1 / span 2}
+
+/* qué pasa después de escribir: línea de tiempo corta junto al formulario */
+.despues{max-width:520px;margin-top:clamp(28px,3vw,36px)}
+.despues__k{margin-bottom:12px;font:500 12px/1.5 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--niebla)}
+/* tramo que une cada número con el siguiente (del borde inferior de un círculo al superior del otro) */
+.despues__list li:not(:last-child)::before{content:"";position:absolute;left:13px;top:35px;bottom:-7px;width:1px;background:rgb(243 242 234 / .2)}
+.despues__list li{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start;padding:7px 0;font-size:16px;line-height:1.5;color:var(--niebla)}
+.despues__list li > span:last-child{padding-top:2px}
+.despues__n{display:grid;place-items:center;width:28px;height:28px;border:1px solid rgb(253 208 0 / .55);border-radius:50%;background:var(--grafito);font:500 11px/1 var(--f-mono);color:var(--amarillo)}
+.despues__list b{font-weight:500;color:var(--hueso)}
+
+/* botón redondo de copiar (y de bajar al mapa) */
+.copiar{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;padding:0;border:1px solid rgb(243 242 234 / .3);border-radius:50%;background:transparent;color:var(--hueso);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.copiar svg{width:18px;height:18px;fill:currentColor}
+.copiar:hover{border-color:var(--amarillo);background:var(--amarillo);color:var(--grafito)}
+.copiar--claro{border-color:var(--linea-clara);color:var(--gris-marca)}
+.copiar--claro:hover{border-color:var(--grafito);background:var(--grafito);color:var(--hueso)}
+html:not(.js) [data-copy],html:not(.js) .solo-js{display:none}   /* copiar necesita JS */
+
+/* tarjeta del formulario: sobresale de la banda oscura */
+.cx-form{position:relative;z-index:2;margin-bottom:calc(-1 * var(--cuelga));padding:clamp(22px,3vw,36px);border-radius:var(--r-card);background:var(--blanco);color:var(--grafito);box-shadow:inset 0 1px 0 rgb(255 255 255 / .6),0 40px 80px -40px rgb(0 0 0 / .6),0 18px 36px -24px rgb(26 28 23 / .45);
+  --focus:var(--grafito);
+  --borde:#8A8D83;   /* borde de campos: 3,4:1 sobre blanco (WCAG 1.4.11) */
+  --error:#A4262C}   /* 7,3:1 sobre blanco */
+@media (min-width:960px){
+  .cx-hero__grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:clamp(48px,6vw,88px);align-items:start}
+  .cx-hero__intro{padding-bottom:clamp(40px,5vw,64px)}
+}
+
+/* =====================================================================
+   Formulario
+   ===================================================================== */
+.form{display:flex;flex-direction:column;gap:24px}
+.form__k{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
+.form__t{margin-top:8px;font-weight:300;font-size:clamp(28px,2.6vw,36px);line-height:1.1;letter-spacing:-.02em}
+.campo{display:flex;flex-direction:column;gap:8px;min-width:0;margin:0;padding:0;border:0}
+.campo__l{padding:0;font-size:15px;font-weight:500;line-height:1.35;color:var(--grafito)}
+legend.campo__l{margin-bottom:12px}   /* la leyenda no participa del gap del fieldset */
+.campo__opc{font-weight:400;color:var(--texto-3)}
+.campo__ayuda{font-size:14px;line-height:1.45;color:var(--texto-3)}
+.campo__error{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;line-height:1.4;color:var(--error)}
+.campo__error[hidden]{display:none}
+.campo__error::before{content:"!";display:grid;place-items:center;flex:none;width:18px;height:18px;border-radius:50%;background:var(--error);font-size:12px;font-weight:700;line-height:1;color:var(--blanco)}
+
+.form input:is([type="text"],[type="email"],[type="tel"]),.form textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid var(--borde);border-radius:var(--r-ui);background:var(--papel);font:inherit;font-size:16px;line-height:1.45;color:var(--grafito);transition:border-color .2s,background-color .2s,box-shadow .2s}
+.form textarea{min-height:128px;resize:vertical}
+.form input:is([type="text"],[type="email"],[type="tel"]):hover,.form textarea:hover{border-color:var(--grafito)}
+/* foco: anillo de 2 px en grafito; el contorno transparente reaparece en modo de alto contraste */
+.form input:is([type="text"],[type="email"],[type="tel"]):focus,.form textarea:focus{outline:2px solid transparent;outline-offset:0;border-color:var(--grafito);background:var(--blanco);box-shadow:0 0 0 1px var(--grafito)}
+.campo.is-error input:is([type="text"],[type="email"],[type="tel"]),.campo.is-error textarea{border-color:var(--error);box-shadow:0 0 0 1px var(--error)}
+
+/* opciones en píldora (radios) */
+.opciones{display:flex;flex-wrap:wrap;gap:8px}
+.opcion{position:relative;display:inline-flex}
+.opcion input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opcion span{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:10px 16px;border:1px solid var(--borde);border-radius:var(--r-pill);background:var(--blanco);font-size:15px;line-height:1.25;color:var(--grafito);transition:background-color .2s,border-color .2s,color .2s}
+.opcion span::before{content:"";flex:none;width:9px;height:9px;border:1px solid var(--borde);border-radius:50%;transition:background-color .2s,border-color .2s}
+.opcion input:hover + span{border-color:var(--grafito)}
+.opcion input:checked + span{background:var(--grafito);border-color:var(--grafito);color:var(--hueso)}
+.opcion input:checked + span::before{background:var(--amarillo);border-color:var(--amarillo)}
+.opcion input:focus-visible + span{outline:2px solid var(--grafito);outline-offset:3px}
+.campo.is-error .opcion span{border-color:var(--error)}
+@media (forced-colors:active){.opcion input:checked + span::before{background:Highlight;border-color:Highlight}}
+
+.campos{display:grid;gap:18px}
+@media (min-width:640px){.campos{grid-template-columns:1fr 1fr;column-gap:16px}.campo--full{grid-column:1 / -1}}
+
+.check{display:flex;align-items:flex-start;gap:12px;font-size:14px;line-height:1.5;color:var(--gris-marca);cursor:pointer}
+.check input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--grafito);cursor:pointer}
+.check a{color:var(--grafito);text-underline-offset:3px}
+
+.form__pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding-top:22px;border-top:1px solid var(--linea-clara)}
+.form__destino{display:flex;flex-direction:column;gap:2px;min-width:0;font-size:15px;font-weight:500;line-height:1.4}
+.form__destino-k{font:500 11px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
+.form__nota{margin-top:-10px;font-size:13px;line-height:1.5;color:var(--texto-3)}
+
+/* aviso después de preparar el correo */
+.form__ok{padding:20px 22px;border-radius:var(--r-card);background:var(--grafito);color:var(--hueso);--focus:var(--amarillo)}
+.form__ok[hidden]{display:none}
+.form__ok:not([hidden]){animation:cxIn .45s var(--ease-out)}
+.form__ok-t{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:500;line-height:1.35}
+.form__ok-t::before{content:"";flex:none;width:12px;height:6px;margin-top:-4px;border-left:2px solid var(--amarillo);border-bottom:2px solid var(--amarillo);transform:rotate(-45deg)}
+.form__ok-p{margin-top:8px;font-size:15px;line-height:1.5;color:var(--niebla)}
+.form__ok-p b{font-weight:500;color:var(--hueso);overflow-wrap:anywhere}
+.form__ok-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+@keyframes cxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* =====================================================================
+   2. Contacto directo por línea
+   ===================================================================== */
+.dir{padding-top:calc(var(--sec) + var(--cuelga))}
+.dir__grid{display:grid;gap:14px}
+.persona{position:relative;display:flex;flex-direction:column;gap:16px;padding:24px;border:1px solid var(--linea-clara);border-radius:var(--r-card);background:var(--blanco);transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.persona.is-destino{border-color:var(--grafito);box-shadow:var(--sh-float)}
+.persona__badge{position:absolute;top:-1px;right:20px;padding:6px 10px;border-radius:0 0 var(--r-ui) var(--r-ui);background:var(--amarillo);font:500 11px/1.2 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--grafito);opacity:0;transform:translateY(-4px);transition:opacity .25s var(--ease),transform .25s var(--ease)}
+.persona.is-destino .persona__badge{opacity:1;transform:none}
+.persona__top{display:flex;align-items:center;gap:14px}
+.persona__ini{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:var(--grafito);font:500 15px/1 var(--f-mono);letter-spacing:.04em;color:var(--hueso);transition:background-color .3s,color .3s}
+.persona.is-destino .persona__ini{background:var(--amarillo);color:var(--grafito)}
+.persona__linea{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
+.persona__n{margin-top:2px;font-weight:400;font-size:clamp(20px,1.8vw,23px);line-height:1.25;letter-spacing:-.01em}
+.persona__temas{font-size:15px;line-height:1.5;color:var(--gris-marca)}
+.persona__datos{margin-top:auto;border-top:1px solid var(--linea-clara)}
+/* etiqueta y botón de copiar en la primera fila; el dato completo debajo, a todo el ancho */
+.persona__datos li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:10px 0;border-bottom:1px solid var(--linea-clara)}
+.persona__datos li:last-child{padding-bottom:0;border-bottom:0}
+.persona__k{font:500 11px/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
+.persona__v{grid-column:1 / -1;font-size:16px;line-height:1.4;color:var(--grafito);text-decoration:none;overflow-wrap:anywhere}
+.persona__v:hover{text-decoration:underline;text-underline-offset:4px}
+.persona__act{grid-column:2;grid-row:1;width:34px;height:34px}
+.persona__act svg{width:16px;height:16px}
+@media (min-width:640px) and (max-width:1099px){
+  .persona{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;align-items:start}
+  .persona__top,.persona__temas{grid-column:1}
+  .persona__datos{grid-column:2;grid-row:1 / span 2;margin-top:0}
+}
+@media (min-width:1100px){.dir__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* =====================================================================
+   3. Sede (usa los estilos de Ubicación del Inicio: .ubi__*)
+   ===================================================================== */
+.sede__mas{display:flex;flex-wrap:wrap;gap:10px 28px}
+.sede__mas .link-arrow{min-height:32px;padding:0;border:0;background:none;color:var(--grafito);cursor:pointer}
+
+/* =====================================================================
+   4. Preguntas frecuentes + "tenga a mano"
+   ===================================================================== */
+.faq__grid{display:grid;gap:32px}
+.faq__head .sec__sub a{color:var(--grafito);text-underline-offset:4px}
+.tenga{position:relative;overflow:hidden;isolation:isolate;margin-top:clamp(24px,3vw,32px);padding:clamp(22px,2.6vw,30px);border-radius:var(--r-card);background:var(--grafito);color:var(--hueso)}
+.tenga::before{content:"";position:absolute;inset:0;z-index:-1;background:url("../img/topo-oscuro.svg") center/cover no-repeat;opacity:.45}
+.tenga__k{margin-bottom:10px;font:500 12px/1.5 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--niebla)}
+.tenga__list li{position:relative;padding:11px 0 11px 30px;border-top:1px solid rgb(243 242 234 / .14);font-size:15px;line-height:1.45}
+.tenga__list li::before{content:"";position:absolute;left:2px;top:calc(11px + .35em);width:12px;height:6px;border-left:2px solid var(--amarillo);border-bottom:2px solid var(--amarillo);transform:rotate(-45deg)}
+.faq__item{border-top:1px solid var(--linea-clara)}
+.faq__item:last-child{border-bottom:1px solid var(--linea-clara)}
+.faq__item summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0;font-size:clamp(18px,1.6vw,21px);line-height:1.35;list-style:none;cursor:pointer;transition:color .2s}
+.faq__item summary::-webkit-details-marker{display:none}
+.faq__item summary::after{content:"";flex:none;width:14px;height:14px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:transform .3s var(--ease)}
+.faq__item[open] summary::after{transform:rotate(45deg)}
+.faq__item summary:hover{color:var(--gris-marca)}
+.faq__a{max-width:68ch;padding:0 40px 22px 0}
+.faq__a p{font-size:16px;line-height:1.6;color:var(--gris-marca)}
+.faq__a a{font-weight:500;color:var(--grafito);text-underline-offset:4px}
+.faq__item[open] .faq__a{animation:cxIn .4s var(--ease-out)}
+@media (min-width:960px){.faq__grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:start}}

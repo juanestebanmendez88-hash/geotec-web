@@ -1,0 +1,164 @@
+/* =====================================================================
+   GEOTEC Ingeniería · Servicios
+   Estilos propios de servicios.html. Se carga después de main.css y usa sus
+   tokens (colores, tipografía, radios, sombras, curvas de movimiento).
+   La cabecera oscura (.pg-hero, .migas) es común a las páginas internas y vive en main.css.
+   ===================================================================== */
+
+/* =====================================================================
+   1. Cabecera: mapa de servicios sobre el ciclo de vida
+   ===================================================================== */
+/* mapa: en móvil, lista de líneas con su etapa; en escritorio, cuadrícula etapas × líneas
+   (dimensionado para que el mapa completo quepa en el primer pantallazo de un escritorio de 900 px de alto) */
+.mapa{margin-top:clamp(28px,3vw,32px)}
+.mapa__k{margin-bottom:14px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--niebla)}
+.mapa__grid{position:relative;display:grid;gap:10px}
+.mapa__etapas{display:none}
+.mapa__barra{position:relative;z-index:1;display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 16px;border:1px solid rgb(243 242 234 / .2);border-radius:var(--r-card);background:rgb(243 242 234 / .05);color:var(--hueso);text-decoration:none;transition:background-color .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease),transform .25s var(--ease)}
+.mapa__n{flex:none;font:500 12px/1 var(--f-mono);letter-spacing:.06em;color:var(--amarillo);transition:color .25s}
+.mapa__t{font-size:17px;line-height:1.3}
+.mapa__e{margin-left:auto;padding-left:12px;font:500 11px/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;text-align:right;color:var(--niebla);transition:color .25s}
+.mapa__barra:hover,.mapa__barra:focus-visible{background:var(--amarillo);border-color:var(--amarillo);color:var(--grafito);transform:translateY(-2px)}
+.mapa__barra:hover .mapa__n,.mapa__barra:hover .mapa__e,.mapa__barra:focus-visible .mapa__n,.mapa__barra:focus-visible .mapa__e{color:var(--grafito)}
+@media (min-width:960px){
+  .mapa__grid{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:8px;column-gap:0}
+  /* líneas verticales que separan las etapas, detrás de las barras */
+  .mapa__grid::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:linear-gradient(90deg,transparent calc(25% - .5px),rgb(243 242 234 / .14) calc(25% - .5px),rgb(243 242 234 / .14) calc(25% + .5px),transparent calc(25% + .5px)),
+               linear-gradient(90deg,transparent calc(50% - .5px),rgb(243 242 234 / .14) calc(50% - .5px),rgb(243 242 234 / .14) calc(50% + .5px),transparent calc(50% + .5px)),
+               linear-gradient(90deg,transparent calc(75% - .5px),rgb(243 242 234 / .14) calc(75% - .5px),rgb(243 242 234 / .14) calc(75% + .5px),transparent calc(75% + .5px))}
+  .mapa__etapas{display:contents}
+  .mapa__etapa{grid-row:1;grid-column:var(--c);position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;padding:0 20px 16px;color:var(--hueso);text-decoration:none}
+  .mapa__etapa::after{content:"";position:absolute;left:20px;right:20px;bottom:8px;height:2px;background:var(--amarillo);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+  .mapa__etapa:hover::after,.mapa__etapa:focus-visible::after{transform:scaleX(1)}
+  .mapa__en{font:500 12px/1 var(--f-mono);letter-spacing:.06em;color:var(--amarillo)}
+  .mapa__et{font-weight:300;font-size:clamp(24px,2.2vw,30px);line-height:1.05;letter-spacing:-.02em}
+  .mapa__ed{font-size:14px;line-height:1.4;color:var(--niebla)}
+  .mapa__barra{grid-column:var(--c);grid-row:var(--r);min-height:44px;padding-block:8px;margin:0 10px}
+  .mapa__e{display:none}   /* en escritorio la etapa la indica la columna */
+  /* al pasar sobre una etapa se resaltan las líneas que trabajan en ella */
+  .mapa__grid:has(.mapa__etapa[data-e="1"]:hover) .mapa__barra[data-e~="1"],
+  .mapa__grid:has(.mapa__etapa[data-e="2"]:hover) .mapa__barra[data-e~="2"],
+  .mapa__grid:has(.mapa__etapa[data-e="3"]:hover) .mapa__barra[data-e~="3"],
+  .mapa__grid:has(.mapa__etapa[data-e="4"]:hover) .mapa__barra[data-e~="4"]{border-color:var(--amarillo);background:rgb(253 208 0 / .12)}
+}
+
+/* =====================================================================
+   2. ¿Qué necesita resolver? (situaciones)
+   ===================================================================== */
+.sit{display:flex;flex-direction:column;gap:10px}
+.sit__tab{display:flex;align-items:baseline;gap:14px;width:100%;padding:16px 18px;border:1px solid var(--linea-clara);border-radius:var(--r-card);background:var(--blanco);font:inherit;font-size:17px;line-height:1.35;text-align:left;color:var(--grafito);cursor:pointer;transition:border-color .2s,background-color .2s,color .2s,box-shadow .2s}
+.sit__tab:hover{border-color:rgb(26 28 23 / .35)}
+.sit__tab[aria-expanded="true"]{background:var(--grafito);border-color:var(--grafito);color:var(--hueso);box-shadow:var(--sh-ink);--focus:var(--amarillo)}
+.sit__tab-n{flex:none;font:500 12px/1 var(--f-mono);letter-spacing:.06em;color:var(--texto-3);transition:color .2s}
+.sit__tab[aria-expanded="true"] .sit__tab-n{color:var(--amarillo)}
+html:not(.js) .sit__tab{display:none}   /* sin JS se leen todas las respuestas, cada una con su título */
+.sit__panel{padding:clamp(22px,3vw,36px);border:1px solid var(--linea-clara);border-radius:var(--r-card);background:var(--blanco);box-shadow:var(--sh-float)}
+.sit__panel:not([hidden]){animation:sitIn .5s var(--ease-out)}
+@keyframes sitIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sit__etapa{display:flex;align-items:center;gap:8px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--gris-marca)}
+.punto{flex:none;width:8px;height:8px;border-radius:50%;background:var(--verde)}
+.sit__q{margin-top:10px;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.015em;text-wrap:balance}
+.sit__cols{display:grid;gap:22px;margin-top:22px}
+.sit__k{margin-bottom:8px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
+.sit__list li{position:relative;padding:9px 0 9px 22px;border-top:1px solid var(--linea-clara);font-size:16px;line-height:1.45}
+.sit__list li::before{content:"";position:absolute;left:0;top:calc(9px + .7em);width:10px;height:2px;background:var(--amarillo-osc)}
+.sit__list--ok li::before{top:calc(9px + .45em);width:10px;height:5px;background:none;border-left:2px solid var(--verde);border-bottom:2px solid var(--verde);transform:rotate(-45deg)}
+.sit__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-top:26px;padding-top:20px;border-top:1px solid var(--linea-clara)}
+@media (min-width:640px){.sit__cols{grid-template-columns:1fr 1fr;gap:28px}}
+@media (min-width:960px){
+  /* pestañas a la izquierda y la respuesta abierta a la derecha (todas ocupan la misma celda) */
+  .sit{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);column-gap:40px;row-gap:10px;align-items:start}
+  .sit__tab{grid-column:1}
+  .sit__panel{grid-column:2;grid-row:1 / span 7;position:sticky;top:calc(var(--nav-h) + 12px)}
+}
+
+/* =====================================================================
+   3. Catálogo de las cinco líneas
+   ===================================================================== */
+.catalogo{position:relative}
+/* barra fija de líneas: bajo la píldora del menú; sube a 0 cuando el menú se oculta al bajar */
+.svc-nav{position:sticky;top:76px;z-index:30;border-block:1px solid var(--linea-clara);background:rgb(247 246 240 / .9);-webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2);transition:top .35s var(--ease)}
+.site-nav.is-hidden ~ main .svc-nav{top:0}
+.svc-nav__list{display:flex;gap:6px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
+.svc-nav__list::-webkit-scrollbar{display:none}
+.svc-nav a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--r-pill);white-space:nowrap;font:500 13px/1.2 var(--f-mono);letter-spacing:.03em;color:var(--gris-marca);text-decoration:none;transition:background-color .2s,color .2s}
+.svc-nav a span{color:var(--texto-3);transition:color .2s}
+.svc-nav a:hover{background:rgb(26 28 23 / .06);color:var(--grafito)}
+.svc-nav a[aria-current]{background:var(--grafito);color:var(--hueso)}
+.svc-nav a[aria-current] span{color:var(--amarillo)}
+
+/* al saltar a una línea, su inicio queda bajo la píldora del menú y la barra de líneas
+   (se suma al scroll-padding-top del html, que ya descuenta el menú) */
+.svc{padding-block:var(--sec);scroll-margin-top:48px}
+.svc:nth-of-type(even){background:var(--blanco)}
+.svc__grid{display:grid;gap:36px}
+.svc__n{font-weight:300;font-size:clamp(48px,5vw,72px);line-height:.9;letter-spacing:-.04em;color:var(--gris-marca)}
+.svc__t{margin-top:10px;font-weight:300;font-size:clamp(32px,3.4vw,46px);line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+.svc__etapas{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.svc__etapas li{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:var(--r-pill);background:var(--grafito);font:500 12px/1.2 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--hueso)}
+.svc__etapas li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amarillo)}
+.svc__intro{margin-top:16px;max-width:52ch;font-size:17px;line-height:1.55;color:var(--gris-marca)}
+.svc__img{margin-top:22px;aspect-ratio:16/9;border-radius:var(--r-card);overflow:hidden;background:var(--linea-clara)}
+.svc__img img{width:100%;height:100%;object-fit:cover}
+.svc__cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px;border-top:1px solid var(--linea-clara)}
+.svc__cifras div{padding:14px 10px 0 0}
+.svc__cifras div + div{padding-left:12px;border-left:1px solid var(--linea-clara)}
+.svc__cifras dt{font-weight:300;font-size:clamp(26px,2.4vw,34px);line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.svc__cifras dd{margin:4px 0 0;font-size:13px;line-height:1.35;color:var(--gris-marca)}
+.svc__lema{margin-top:20px;padding-left:14px;border-left:3px solid var(--amarillo);font-weight:300;font-size:22px;line-height:1.3;letter-spacing:-.01em}
+.svc__cta{margin-top:22px}
+
+.svc__cards{display:grid;gap:12px}
+.svc-card{position:relative;display:flex;flex-direction:column;padding:22px 22px 20px;border:1px solid var(--linea-clara);border-radius:var(--r-card);background:var(--blanco);transition:border-color .25s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
+.svc:nth-of-type(even) .svc-card{background:var(--papel)}
+.svc-card::before{content:"";position:absolute;left:22px;right:22px;top:-1px;height:2px;background:var(--amarillo);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.svc-card:hover{border-color:rgb(26 28 23 / .25);box-shadow:var(--sh-float);transform:translateY(-2px)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-card--wide{grid-column:1 / -1}
+.svc-card__n{font:500 12px/1 var(--f-mono);letter-spacing:.06em;color:var(--texto-3)}
+.svc-card__t{margin-top:10px;font-weight:400;font-size:20px;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.svc-card__p{margin-top:8px;font-size:16px;line-height:1.5;color:var(--gris-marca)}
+.svc-card__tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:16px}
+.svc-card__tags li{padding:5px 10px;border-radius:var(--r-pill);background:rgb(26 28 23 / .05);font:500 11px/1.25 var(--f-mono);letter-spacing:.03em;color:var(--gris-marca)}
+.svc-card__list{display:grid;gap:0;margin-top:12px}
+.svc-card__list li{position:relative;padding:9px 0 9px 20px;border-top:1px solid var(--linea-clara);font-size:16px;line-height:1.45;color:var(--gris-marca)}
+.svc-card__list li::before{content:"";position:absolute;left:0;top:calc(9px + .7em);width:10px;height:2px;background:var(--amarillo-osc)}
+.svc-card__list b{font-weight:500;color:var(--grafito)}
+
+.svc__extra{margin-top:20px;padding:22px;border-radius:var(--r-card);background:var(--grafito);color:var(--hueso)}
+.svc__extra-k{margin-bottom:14px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--niebla)}
+.svc__refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.svc__refs li{display:flex;flex-direction:column;gap:2px}
+.svc__refs b{font-weight:300;font-size:30px;line-height:1;letter-spacing:-.02em;color:var(--hueso)}
+.svc__refs span{font-size:14px;line-height:1.35;color:var(--niebla)}
+@media (min-width:640px){
+  .svc__cards{grid-template-columns:1fr 1fr}
+  .svc-card__list{grid-template-columns:1fr 1fr;column-gap:24px}
+  .svc__refs{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (min-width:960px){
+  .svc__grid{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:64px;align-items:start}
+}
+/* la columna de la línea queda fija mientras se leen sus servicios, solo si cabe en la pantalla */
+@media (min-width:960px) and (min-height:860px){
+  .svc__sticky{position:sticky;top:calc(76px + 60px + 20px);transition:top .35s var(--ease)}
+  .site-nav.is-hidden ~ main .svc__sticky{top:calc(60px + 20px)}
+}
+
+/* =====================================================================
+   4. Cómo trabajamos
+   ===================================================================== */
+.pasos{display:grid;gap:0;counter-reset:paso}
+.paso{position:relative;padding:22px 0 26px;border-top:1px solid var(--linea-clara)}
+.paso::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:2px;background:var(--amarillo)}
+.paso__n{font:500 12px/1 var(--f-mono);letter-spacing:.06em;color:var(--texto-3)}
+.paso__t{margin-top:12px;font-weight:400;font-size:clamp(22px,2vw,26px);line-height:1.2;letter-spacing:-.015em}
+.paso__p{margin-top:8px;max-width:40ch;font-size:16px;line-height:1.5;color:var(--gris-marca)}
+@media (min-width:900px){
+  .pasos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .paso{padding-right:32px}
+}
+.aristas{margin-top:clamp(28px,4vw,44px)}
+.aristas__k{margin-bottom:12px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
+/* .chips y la tarjeta de cierre (.cta-fin) son comunes a las páginas internas: viven en main.css */

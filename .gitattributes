@@ -1,0 +1,2 @@
+# Sin conversion de saltos de linea: se publica byte a byte (la vCard usa CRLF)
+* -text

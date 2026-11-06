@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:GEOTEC Ingeniería Ltda.
+ORG:GEOTEC Ingeniería Ltda.
+X-ABShowAs:COMPANY
+TEL;TYPE=WORK,VOICE:+57 318 707 0358
+EMAIL;TYPE=INTERNET,WORK:comercial@geotecingenieria.com
+ADR;TYPE=WORK:;Oficina 405;Carrera 15 n.º 92-29;Bogotá;Bogotá D.C.;;Colombia
+URL:https://www.geotecingenieria.com/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/company/geotec-ingenieria-ltda/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/geotecingenieria/
+END:VCARD

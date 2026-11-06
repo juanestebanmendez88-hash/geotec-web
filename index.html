@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEOTEC Ingeniería | Consultoría ambiental en Colombia desde 2000</title>
+<meta name="description" content="Consultoría ambiental en Colombia desde 2000: estudios ambientales, seguimiento y cumplimiento, sostenibilidad y cierre de proyectos. ISO 9001, 14001 y 45001.">
+<link rel="canonical" href="https://www.geotecingenieria.com/">
+<meta name="theme-color" content="#1A1C17">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="GEOTEC Ingeniería">
+<meta property="og:title" content="GEOTEC Ingeniería | Consultoría ambiental en Colombia desde 2000">
+<meta property="og:description" content="Ingeniería que convierte complejidad en decisiones confiables: estudios, cumplimiento, sostenibilidad y cierre de proyectos.">
+<meta property="og:image" content="assets/img/og-geotec.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="assets/img/favicons/apple-touch-icon.png">
+
+<!-- Antes de pintar: decidir si se muestra el preámbulo (solo la primera vez por sesión y sin "reducir movimiento"). -->
+<script>
+  document.documentElement.classList.add('js');
+  try {
+    if (sessionStorage.getItem('geotec-intro') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('sin-intro');
+    }
+  } catch (e) { document.documentElement.classList.add('sin-intro'); }
+  // Seguridad: si main.js no se ejecuta, el preámbulo no puede dejar la página tapada.
+  setTimeout(function () { if (!window.GEOTEC_JS) document.documentElement.classList.add('sin-intro'); }, 4000);
+</script>
+
+<!-- Google Tag Manager: la web actual usa el contenedor GTM-MBZMQ6ST. Se activa al publicar (no en el prototipo). -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero/trayectoria-1920.webp"
+      imagesrcset="assets/img/hero/trayectoria-1280.webp 1280w, assets/img/hero/trayectoria-1920.webp 1920w, assets/img/hero/trayectoria-2560.webp 2560w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero/trayectoria-v-720.webp"
+      imagesrcset="assets/img/hero/trayectoria-v-720.webp 720w, assets/img/hero/trayectoria-v-1080.webp 1080w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="assets/css/main.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "GEOTEC Ingeniería Ltda.",
+  "url": "https://www.geotecingenieria.com/",
+  "logo": "https://www.geotecingenieria.com/assets/img/word-gris.png",
+  "foundingDate": "2000",
+  "email": "comercial@geotecingenieria.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Carrera 15 No. 92-29, oficina 405",
+    "addressLocality": "Bogotá",
+    "addressRegion": "Bogotá D.C.",
+    "addressCountry": "CO"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/geotec-ingenieria-ltda/",
+    "https://www.instagram.com/geotecingenieria/"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ================= Preámbulo: isotipo girando mientras carga la página (solo la primera visita de la sesión) ================= -->
+<div class="intro" data-intro>
+  <div class="intro__loader" aria-hidden="true"><img src="assets/img/iso-gris.png" width="77" height="99" alt=""></div>
+</div>
+
+<!-- ================= Navegación ================= -->
+<header class="site-nav" data-nav>
+  <nav class="nav wrap" aria-label="Principal">
+    <a class="logo" href="#inicio" aria-label="GEOTEC Ingeniería Ltda., ir al inicio">
+      <span class="logo__set logo__set--blanco" aria-hidden="true">
+        <img class="logo__iso" src="assets/img/iso-blanco.png" width="77" height="99" alt="">
+        <img class="logo__word" src="assets/img/word-blanco.png" width="419" height="101" alt="">
+      </span>
+      <span class="logo__set logo__set--gris" aria-hidden="true">
+        <img class="logo__iso" src="assets/img/iso-gris.png" width="77" height="99" alt="">
+        <img class="logo__word" src="assets/img/word-gris.png" width="420" height="100" alt="">
+      </span>
+    </a>
+    <ul class="nav__links" id="menu-principal">
+      <li><a href="#inicio" data-nav-link aria-current="page">Nosotros</a></li>
+      <li><a href="servicios.html" data-nav-link>Servicios</a></li>
+      <li><a href="proyectos.html" data-nav-link>Proyectos</a></li>
+      <li><a href="novedades.html" data-nav-link>Novedades y eventos</a></li>
+      <li class="nav__only-mobile"><a href="contacto.html" data-nav-link>Contacto</a></li>
+    </ul>
+    <a class="btn btn--signal btn--sm nav__cta" href="contacto.html">Contacto</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<!-- ================= Hero: cinco capítulos que siguen el ciclo de vida ================= -->
+<section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Lo que hace GEOTEC" data-hero>
+  <div class="hero__stage" data-sd="hero-stage">
+    <div class="hero__slides">
+      <figure class="slide is-active" data-slide>
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" srcset="assets/img/hero/trayectoria-v-720.webp 720w, assets/img/hero/trayectoria-v-1080.webp 1080w" sizes="100vw">
+          <img src="assets/img/hero/trayectoria-1920.webp" srcset="assets/img/hero/trayectoria-1280.webp 1280w, assets/img/hero/trayectoria-1920.webp 1920w, assets/img/hero/trayectoria-2560.webp 2560w" sizes="100vw" width="1920" height="1080" fetchpriority="high" decoding="async" alt="Profesionales de GEOTEC recorren a pie una sabana inundable durante un estudio de campo.">
+        </picture>
+      </figure>
+      <figure class="slide" data-slide>
+        <video class="slide__video" muted playsinline loop preload="none" poster="assets/video/fauna-oso-hormiguero-poster.webp" aria-label="Oso hormiguero gigante registrado por una cámara trampa durante un monitoreo de fauna." data-src="assets/video/fauna-oso-hormiguero.mp4"></video>
+      </figure>
+      <figure class="slide" data-slide>
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" data-srcset="assets/img/hero/acompanar-v-720.webp 720w, assets/img/hero/acompanar-v-1080.webp 1080w" sizes="100vw">
+          <img data-src="assets/img/hero/acompanar-1920.webp" data-srcset="assets/img/hero/acompanar-1280.webp 1280w, assets/img/hero/acompanar-1920.webp 1920w" sizes="100vw" width="1920" height="1080" decoding="async" alt="Equipo de GEOTEC con casco revisa obligaciones ambientales en una instalación en operación.">
+        </picture>
+      </figure>
+      <figure class="slide" data-slide>
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" data-srcset="assets/img/hero/sostener-v-720.webp 720w, assets/img/hero/sostener-v-1080.webp 1080w" sizes="100vw">
+          <img data-src="assets/img/hero/sostener-1920.webp" data-srcset="assets/img/hero/sostener-1280.webp 1280w, assets/img/hero/sostener-1920.webp 1920w, assets/img/hero/sostener-2560.webp 2560w" sizes="100vw" width="1920" height="1080" decoding="async" alt="Vista con dron de un área inundable con pozos cercados, donde profesionales realizan monitoreo ambiental.">
+        </picture>
+      </figure>
+      <figure class="slide" data-slide>
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" data-srcset="assets/img/hero/cerrar-v-720.webp 720w" sizes="100vw">
+          <img data-src="assets/img/hero/cerrar-1920.webp" data-srcset="assets/img/hero/cerrar-1280.webp 1280w, assets/img/hero/cerrar-1920.webp 1920w" sizes="100vw" width="1920" height="1080" decoding="async" alt="Vista con dron de una plataforma en proceso de cierre, con la vegetación recuperando el área.">
+        </picture>
+      </figure>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__shade" data-sd="hero-shade" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__content wrap" data-sd="hero-content">
+    <h1 class="sr-only">GEOTEC Ingeniería · Consultoría ambiental en Colombia desde 2000</h1>
+    <div class="hero__captions">
+      <div class="cap is-active" data-cap>
+        <p class="cap__t"><span>Más de 26 años de trayectoria en consultoría ambiental</span></p>
+        <!-- subtítulos en formato "Item · Item": el espacio duro antes del punto evita que una línea empiece con "·" -->
+        <p class="cap__s">Hidrocarburos&nbsp;· Minería&nbsp;· Energías alternativas&nbsp;· Infraestructura</p>
+      </div>
+      <div class="cap" data-cap aria-hidden="true">
+        <p class="cap__t"><span>Estudios ambientales que hacen viables los proyectos</span></p>
+        <p class="cap__s">Estudios de Impacto Ambiental (EIA)&nbsp;· Planes y Medidas de Manejo Ambiental (PMA y MMA)&nbsp;· Diagnóstico Ambiental de Alternativas (DAA)&nbsp;· Consulta previa y participación ciudadana</p>
+      </div>
+      <div class="cap" data-cap aria-hidden="true">
+        <p class="cap__t"><span>Cumplimiento ambiental ante la autoridad</span></p>
+        <p class="cap__s">Informes de Cumplimiento Ambiental (ICA)&nbsp;· Saneamiento de expedientes</p>
+      </div>
+      <div class="cap" data-cap aria-hidden="true">
+        <p class="cap__t"><span>Sostenemos el desempeño ambiental y social de los proyectos</span></p>
+        <p class="cap__s">Capacidades especializadas&nbsp;· Conocimiento del territorio&nbsp;· Referentes internacionales (ESG, IFC, GRI y ODS)</p>
+      </div>
+      <div class="cap" data-cap aria-hidden="true">
+        <p class="cap__t"><span>Cierre y abandono con evidencia verificable</span></p>
+        <p class="cap__s">Desmantelamiento&nbsp;· Restauración&nbsp;· Cierre de obligaciones y expedientes</p>
+      </div>
+    </div>
+    <div class="ctas hero__ctas">
+      <a class="btn btn--signal" href="servicios.html">Conozca nuestros servicios <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--ghost-dark" href="proyectos.html">Ver proyectos</a>
+    </div>
+  </div>
+
+  <div class="hero__bar wrap" data-sd="hero-content">
+    <div class="hero__ctrl">
+      <button type="button" class="hero__btn" data-prev aria-label="Imagen anterior">
+        <svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
+      </button>
+      <button type="button" class="hero__btn hero__pause" aria-pressed="false" data-pause>
+        <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+        <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg>
+      </button>
+      <button type="button" class="hero__btn" data-next aria-label="Imagen siguiente">
+        <svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Todo lo que sigue sube sobre el hero como una cortina -->
+<div class="after-hero">
+
+<!-- ================= Nosotros ================= -->
+<section class="sec nosotros" id="nosotros" aria-labelledby="nosotros-title">
+  <div class="wrap nosotros__grid">
+    <div class="nosotros__text">
+      <p class="eyebrow" data-reveal>Quiénes somos</p>
+      <h2 class="h2" id="nosotros-title" data-reveal style="--d:80ms">Aliado estratégico para la continuidad ambiental de su operación.</h2>
+      <p class="nosotros__lead" data-highlight>GEOTEC Ingeniería es una firma colombiana de ingeniería y consultoría ambiental, civil y sanitaria, constituida en el año 2000 y con sede en Bogotá. Integramos experiencia técnica, regulatoria y social para acompañar a nuestros clientes en todo el ciclo de vida de sus proyectos: desde la viabilidad y el licenciamiento hasta el seguimiento, la sostenibilidad y el cierre.</p>
+      <p class="nosotros__p" data-reveal>Nuestro enfoque es preventivo: anticipamos riesgos, reducimos la exposición a sanciones y construimos soluciones técnicamente defendibles ante la autoridad ambiental.</p>
+      <div class="sectores" data-reveal>
+        <p class="sectores__p">Con una trayectoria consolidada en hidrocarburos, minería, energías alternativas e infraestructura.</p>
+      </div>
+    </div>
+    <!-- Molino: fotos del trabajo de GEOTEC dentro de las aspas del isotipo (versión del componente guardado, sin tarjetas).
+         Las fotos se cargan al acercarse (data-href); sin JS quedan las aspas de color. -->
+    <figure class="nosotros__molino molino" data-molino data-reveal style="--d:120ms">
+      <div class="molino__giro" data-sd="molino">
+        <svg viewBox="0 0 840 840" role="img" aria-labelledby="molino-t">
+          <title id="molino-t">Isotipo de GEOTEC formado por fotografías de su trabajo: el equipo en campo, un río, los cerros y la fauna del territorio.</title>
+          <defs>
+            <clipPath id="nm-1"><rect x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(-90) skewX(-30)"/></clipPath>
+            <clipPath id="nm-2"><rect x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(-18) skewX(-30)"/></clipPath>
+            <clipPath id="nm-3"><rect x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(54) skewX(-30)"/></clipPath>
+            <clipPath id="nm-4"><rect x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(126) skewX(-30)"/></clipPath>
+            <clipPath id="nm-5"><rect x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(198) skewX(-30)"/></clipPath>
+          </defs>
+          <g class="aspa" style="--d:80ms"><rect class="aspa__fondo" x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(-90) skewX(-30)"/><image data-href="assets/img/nosotros/aspa-rio.webp" x="230" y="-9" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#nm-1)"/></g>
+          <g class="aspa" style="--d:160ms"><rect class="aspa__fondo" x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(-18) skewX(-30)"/><image data-href="assets/img/nosotros/aspa-martin-pescador.webp" x="457" y="156" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#nm-2)"/></g>
+          <g class="aspa" style="--d:240ms"><rect class="aspa__fondo" x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(54) skewX(-30)"/><image data-href="assets/img/nosotros/aspa-ardilla.webp" x="371" y="423" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#nm-3)"/></g>
+          <g class="aspa" style="--d:320ms"><rect class="aspa__fondo" x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(126) skewX(-30)"/><image data-href="assets/img/nosotros/aspa-cerros.webp" x="90" y="423" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#nm-4)"/></g>
+          <g class="aspa" style="--d:400ms"><rect class="aspa__fondo" x="104" y="-56" width="270" height="112" rx="26" transform="translate(420 420) rotate(198) skewX(-30)"/><image data-href="assets/img/nosotros/aspa-equipo.webp" x="3" y="156" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#nm-5)"/></g>
+          <g class="aspa" style="--d:480ms"><rect x="250" y="-15" width="110" height="30" rx="9" transform="translate(420 420) rotate(-54) skewX(-30)" fill="#FDD000"/></g>
+          <g class="aspa" style="--d:540ms"><rect x="250" y="-15" width="110" height="30" rx="9" transform="translate(420 420) rotate(162) skewX(-30)" fill="#97A419"/></g>
+          <g class="aspa" style="--d:600ms"><rect x="-36" y="-11" width="72" height="22" rx="7" transform="translate(96 92) rotate(-30) skewX(-30)" fill="#FDD000"/></g>
+          <g class="aspa" style="--d:660ms"><rect x="-30" y="-9" width="60" height="18" rx="6" transform="translate(770 760) rotate(30) skewX(-30)" fill="#54574E" opacity=".75"/></g>
+          <g class="aspa" style="--d:720ms"><rect x="-26" y="-8" width="52" height="16" rx="5" transform="translate(70 760) rotate(60) skewX(-30)" fill="#97A419" opacity=".85"/></g>
+        </svg>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= Experiencia y trayectoria (informe técnico con desplazamiento) ================= -->
+<section class="sec trayectoria" id="trayectoria" aria-labelledby="tray-title">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal>Experiencia y trayectoria</p>
+      <h2 class="h2" id="tray-title" data-reveal style="--d:80ms">26 años de trabajo que se miden en resultados.</h2>
+      <p class="sec__sub" data-reveal style="--d:160ms">Cifras consolidadas en estudios, gestión regulatoria y relacionamiento territorial en proyectos de hidrocarburos, minería, energías alternativas e infraestructura.</p>
+    </header>
+
+    <div class="tray" data-tray>
+      <div class="tray__visual" aria-hidden="true">
+        <div class="tray__frame">
+          <img class="tray__media is-active" src="assets/img/trayectoria/estudios-1000.webp" srcset="assets/img/trayectoria/estudios-640.webp 640w, assets/img/trayectoria/estudios-1000.webp 1000w" sizes="40vw" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+          <img class="tray__media" src="assets/img/trayectoria/relacionamiento-1000.webp" srcset="assets/img/trayectoria/relacionamiento-640.webp 640w, assets/img/trayectoria/relacionamiento-1000.webp 1000w" sizes="40vw" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+          <video class="tray__media" muted playsinline loop preload="none" poster="assets/video/fauna-zorro-poster.webp" data-src="assets/video/fauna-zorro.mp4"></video>
+          <img class="tray__media" src="assets/img/trayectoria/actos-1000.webp" srcset="assets/img/trayectoria/actos-640.webp 640w, assets/img/trayectoria/actos-1000.webp 1000w" sizes="40vw" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+          <img class="tray__media" src="assets/img/trayectoria/ica-1000.webp" srcset="assets/img/trayectoria/ica-640.webp 640w, assets/img/trayectoria/ica-1000.webp 1000w" sizes="40vw" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+          <img class="tray__media" src="assets/img/trayectoria/actas-1000.webp" srcset="assets/img/trayectoria/actas-640.webp 640w, assets/img/trayectoria/actas-1000.webp 1000w" sizes="40vw" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+          <p class="photo-tag tray__caption" data-tray-caption>Monitoreo de primates · caracterización biótica</p>
+        </div>
+        <div class="tray__years"><span>2000</span><span class="tray__years-line"><span data-tray-years></span></span><span>2026</span></div>
+      </div>
+
+      <ol class="tray__list" data-tray-list>
+        <li class="tray__row is-active" data-tray-row data-caption="Monitoreo de primates · caracterización biótica">
+          <p class="tray__tag">Viabilizar</p>
+          <p class="tray__num" data-count="300" data-prefix="+">+300</p>
+          <h3 class="tray__label">Estudios ambientales</h3>
+          <p class="tray__desc">EIA, PMA, MMA y estudios especializados que soportan el licenciamiento de los proyectos.</p>
+          <img class="tray__inline" src="assets/img/trayectoria/estudios-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Mono ardilla registrado durante un monitoreo de fauna.">
+        </li>
+        <li class="tray__row" data-tray-row data-caption="Reunión comunitaria · mecanismos de participación">
+          <p class="tray__tag">Viabilizar</p>
+          <p class="tray__num" data-count="150" data-prefix="+">+150</p>
+          <h3 class="tray__label">Procesos de relacionamiento</h3>
+          <p class="tray__desc">Participación y diálogo territorial con comunidades, entidades y otros actores pertinentes.</p>
+          <img class="tray__inline" src="assets/img/trayectoria/relacionamiento-movil-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="Profesional de GEOTEC presenta los mecanismos de participación a una comunidad reunida bajo los árboles.">
+        </li>
+        <li class="tray__row" data-tray-row data-caption="Cámara trampa · monitoreo de fauna">
+          <p class="tray__tag">Viabilizar</p>
+          <p class="tray__num" data-count="100" data-prefix="+">+100</p>
+          <h3 class="tray__label">Monitoreos y modelaciones</h3>
+          <p class="tray__desc">Información técnica para caracterizar flora, fauna y recurso hídrico superficial y subterráneo.</p>
+          <img class="tray__inline" src="assets/video/fauna-zorro-poster.webp" width="1280" height="652" loading="lazy" decoding="async" alt="Zorro registrado por una cámara trampa durante un monitoreo de fauna.">
+        </li>
+        <li class="tray__row" data-tray-row data-caption="Gestión regulatoria · sede Bogotá">
+          <p class="tray__tag">Acompañar</p>
+          <p class="tray__num" data-count="5000" data-prefix="+">+5.000</p>
+          <h3 class="tray__label">Actos administrativos atendidos</h3>
+          <p class="tray__desc">Respuesta técnica y jurídica oportuna ante la autoridad ambiental.</p>
+          <img class="tray__inline" src="assets/img/trayectoria/actos-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Profesional de GEOTEC trabajando en la gestión documental de expedientes.">
+        </li>
+        <li class="tray__row" data-tray-row data-caption="Seguimiento en campo">
+          <p class="tray__tag">Acompañar</p>
+          <p class="tray__num" data-count="400" data-prefix="+">+400</p>
+          <h3 class="tray__label">Informes de Cumplimiento Ambiental</h3>
+          <p class="tray__desc">ICA elaborados con trazabilidad técnica y documental.</p>
+          <img class="tray__inline" src="assets/img/trayectoria/ica-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Profesional de GEOTEC verifica condiciones ambientales en una instalación.">
+        </li>
+        <li class="tray__row" data-tray-row data-caption="Verificación de obligaciones">
+          <p class="tray__tag">Acompañar</p>
+          <p class="tray__num" data-count="3000" data-prefix="+">+3.000</p>
+          <h3 class="tray__label">Actas de seguimiento saneadas</h3>
+          <p class="tray__desc">Expedientes al día y obligaciones cerradas con evidencia.</p>
+          <img class="tray__inline" src="assets/img/trayectoria/actas-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Profesional de GEOTEC revisa documentos de seguimiento en campo.">
+        </li>
+      </ol>
+    </div>
+
+    <div class="tray__cta" data-reveal>
+      <a class="btn btn--ink" href="proyectos.html">Ver proyectos <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Con quién trabajamos ================= -->
+<section class="sec clientes" id="clientes" aria-labelledby="clientes-title">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal>Con quién trabajamos</p>
+      <h2 class="h2" id="clientes-title" data-reveal style="--d:80ms">Experiencia junto a organizaciones líderes.</h2>
+      <p class="sec__sub" data-reveal style="--d:160ms">Una trayectoria construida junto a organizaciones de hidrocarburos, minería, energías alternativas, infraestructura, industria y sector público.</p>
+    </header>
+  </div>
+  <div class="marquee" data-reveal style="--d:200ms">
+    <!-- Etiquetas por sector: las del sitio (hidrocarburos, minería, energías alternativas, infraestructura y
+         sector público, más industria) y "Abandono y desmantelamiento", que el Corporate Book (p. 4) usa como
+         grupo de clientes y el usuario pidió conservar. -->
+    <div class="marquee__row" style="--dur:58s">
+      <div class="marquee__inner">
+        <ul class="marquee__list">
+          <li class="marquee__label">Hidrocarburos</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/ecopetrol.png" width="121" height="43" loading="lazy" alt="Ecopetrol"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/grantierra.png" width="127" height="41" loading="lazy" alt="Gran Tierra Energy"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/ocensa.png" width="135" height="38" loading="lazy" alt="Ocensa"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/bp.png" width="94" height="55" loading="lazy" alt="bp"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/frontera.png" width="154" height="34" loading="lazy" alt="Frontera Energy"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/exxonmobil.png" width="166" height="31" loading="lazy" alt="ExxonMobil"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/equion.png" width="98" height="53" loading="lazy" alt="Equion Energía"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/cenit.png" width="91" height="57" loading="lazy" alt="Cenit"></li>
+        </ul>
+        <ul class="marquee__list" aria-hidden="true">
+          <li class="marquee__label">Hidrocarburos</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/ecopetrol.png" width="121" height="43" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/grantierra.png" width="127" height="41" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/ocensa.png" width="135" height="38" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/bp.png" width="94" height="55" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/frontera.png" width="154" height="34" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/exxonmobil.png" width="166" height="31" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/equion.png" width="98" height="53" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/cenit.png" width="91" height="57" loading="lazy" alt=""></li>
+        </ul>
+      </div>
+    </div>
+    <div class="marquee__row marquee__row--rev" style="--dur:70s">
+      <div class="marquee__inner">
+        <ul class="marquee__list">
+          <li class="marquee__label">Abandono y desmantelamiento</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/petrosantander.png" width="144" height="36" loading="lazy" alt="PetroSantander"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/petrobras.png" width="161" height="32" loading="lazy" alt="Petrobras"></li>
+          <li class="marquee__label">Minería</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/bhp.png" width="94" height="55" loading="lazy" alt="BHP"></li>
+          <li class="marquee__label">Energías alternativas</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/twsolar.png" width="113" height="46" loading="lazy" alt="TW Solar"></li>
+          <li class="marquee__label">Infraestructura y sector público</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/mintransporte.png" width="140" height="37" loading="lazy" alt="Ministerio de Transporte"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/anh.png" width="104" height="50" loading="lazy" alt="Agencia Nacional de Hidrocarburos"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/uaesp.png" width="87" height="60" loading="lazy" alt="UAESP"></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/fonade.png" width="58" height="60" loading="lazy" alt="FONADE"></li>
+          <li class="marquee__label">Industria</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/femsa.png" width="99" height="52" loading="lazy" alt="Coca-Cola FEMSA"></li>
+        </ul>
+        <ul class="marquee__list" aria-hidden="true">
+          <li class="marquee__label">Abandono y desmantelamiento</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/petrosantander.png" width="144" height="36" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/petrobras.png" width="161" height="32" loading="lazy" alt=""></li>
+          <li class="marquee__label">Minería</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/bhp.png" width="94" height="55" loading="lazy" alt=""></li>
+          <li class="marquee__label">Energías alternativas</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/twsolar.png" width="113" height="46" loading="lazy" alt=""></li>
+          <li class="marquee__label">Infraestructura y sector público</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/mintransporte.png" width="140" height="37" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/anh.png" width="104" height="50" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/uaesp.png" width="87" height="60" loading="lazy" alt=""></li>
+          <li class="marquee__logo"><img src="assets/img/clientes/fonade.png" width="58" height="60" loading="lazy" alt=""></li>
+          <li class="marquee__label">Industria</li>
+          <li class="marquee__logo"><img src="assets/img/clientes/femsa.png" width="99" height="52" loading="lazy" alt=""></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ¿Por qué confiar en nosotros? ================= -->
+<section class="sec sec--white confianza" id="confianza" aria-labelledby="conf-title">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal>¿Por qué confiar en nosotros?</p>
+      <h2 class="h2" id="conf-title" data-reveal style="--d:80ms">Está eligiendo certeza.</h2>
+      <p class="sec__sub" data-reveal style="--d:160ms">Un solo equipo que articula conocimiento, estrategia e implementación, con herramientas propias para decidir mejor.</p>
+    </header>
+
+    <div class="conf__cards">
+      <article class="conf-card" id="innolab" data-reveal>
+        <figure class="conf-card__media" data-curtain>
+          <img src="assets/img/confianza/innolab-1400.webp" srcset="assets/img/confianza/innolab-900.webp 900w, assets/img/confianza/innolab-1400.webp 1400w" sizes="(min-width: 960px) 48vw, 100vw" width="1400" height="933" loading="lazy" decoding="async" alt="Profesional de GEOTEC trabaja en una herramienta digital de gestión ambiental.">
+          <figcaption class="photo-tag">InnoLab · Bogotá</figcaption>
+        </figure>
+        <p class="conf-card__k">Innovación</p>
+        <h3 class="h3">InnoLab, nuestro laboratorio de innovación y tecnología</h3>
+        <p class="conf-card__p">Convertimos necesidades operativas en soluciones digitales que fortalecen la trazabilidad, anticipan riesgos y mejoran la toma de decisiones.</p>
+        <ul class="pills">
+          <li>Automatización documental</li><li>Trazabilidad y control</li><li>Reportes automatizados</li><li>Soluciones con IA</li>
+        </ul>
+      </article>
+      <article class="conf-card" data-reveal style="--d:120ms">
+        <figure class="conf-card__media" data-curtain>
+          <img src="assets/img/confianza/equipo-1400.webp" srcset="assets/img/confianza/equipo-900.webp 900w, assets/img/confianza/equipo-1400.webp 1400w" sizes="(min-width: 960px) 48vw, 100vw" width="1400" height="933" loading="lazy" decoding="async" alt="Equipo de GEOTEC trabajando en la sede de Bogotá.">
+          <figcaption class="photo-tag">Sede Bogotá</figcaption>
+        </figure>
+        <p class="conf-card__k">Equipo</p>
+        <h3 class="h3">Un solo equipo, todas las disciplinas</h3>
+        <p class="conf-card__p">Especialistas ambientales, sociales, jurídicos y territoriales que trabajan de forma articulada para atender desafíos regulatorios, ambientales, sociales y operativos.</p>
+      </article>
+    </div>
+
+    <ol class="certezas">
+      <li data-reveal><span class="certezas__n">01</span><h3><span>Certeza</span> técnica</h3><p>26 años de experiencia aplicada.</p></li>
+      <li data-reveal style="--d:70ms"><span class="certezas__n">02</span><h3><span>Certeza</span> operativa</h3><p>Conocimiento real de los activos y su dinámica.</p></li>
+      <li data-reveal style="--d:140ms"><span class="certezas__n">03</span><h3><span>Certeza</span> preventiva</h3><p>Capacidad para anticipar riesgos.</p></li>
+      <li data-reveal style="--d:210ms"><span class="certezas__n">04</span><h3><span>Certeza</span> documental</h3><p>Trazabilidad, calidad y tecnología aplicada.</p></li>
+      <li data-reveal style="--d:280ms"><span class="certezas__n">05</span><h3><span>Certeza</span> regulatoria</h3><p>Soluciones defendibles ante la autoridad.</p></li>
+    </ol>
+
+    <div class="iso" data-reveal>
+      <p class="iso__k">Sistema de gestión certificado</p>
+      <ul class="iso__list"><li>ISO 9001</li><li>ISO 14001</li><li>ISO 45001</li></ul>
+      <p class="iso__k">Certificación LL-C</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Líneas de negocio ================= -->
+<section class="sec lineas" id="servicios" aria-labelledby="lineas-title">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal>Líneas de negocio</p>
+      <h2 class="h2" id="lineas-title" data-reveal style="--d:80ms">Especialidades para proyectos complejos, en todo su ciclo de vida.</h2>
+    </header>
+    <div class="lineas__panels" data-lineas data-reveal style="--d:160ms">
+      <article class="linea is-open" tabindex="0">
+        <img class="linea__img" src="assets/img/lineas/estudios-900.webp" srcset="assets/img/lineas/estudios-600.webp 600w, assets/img/lineas/estudios-900.webp 900w" sizes="(min-width: 900px) 40vw, 100vw" width="900" height="1200" loading="lazy" decoding="async" alt="Rana platanera sobre una rama en el agua, registrada durante una caracterización biótica.">
+        <div class="linea__body">
+          <p class="linea__n">01</p>
+          <h3 class="linea__t">Estudios ambientales</h3>
+          <div class="linea__more">
+            <p>Estudios que viabilizan proyectos y soportan su licenciamiento ante la autoridad ambiental.</p>
+            <ul><li>DAA, EIA, PMA y Medidas de Manejo Ambiental (MMA)</li><li>Consulta previa y participación ciudadana</li><li>Estudios especializados: hidrogeología, dinámica fluvial, aire y ruido</li><li>Gestión del riesgo de desastres</li></ul>
+            <a class="link-arrow" href="servicios.html#estudios">Ver servicios <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="linea" tabindex="0">
+        <img class="linea__img" src="assets/img/lineas/seguimiento-900.webp" srcset="assets/img/lineas/seguimiento-600.webp 600w, assets/img/lineas/seguimiento-900.webp 900w" sizes="(min-width: 900px) 40vw, 100vw" width="900" height="1200" loading="lazy" decoding="async" alt="Profesional de GEOTEC con casco y planilla durante una visita de seguimiento en campo.">
+        <div class="linea__body">
+          <p class="linea__n">02</p>
+          <h3 class="linea__t">Seguimiento y cumplimiento</h3>
+          <div class="linea__more">
+            <p>Cumplimiento de licencias y permisos, y respuesta oportuna a la autoridad ambiental.</p>
+            <ul><li>Gestión de cumplimiento e ICA</li><li>Saneamiento de expedientes</li><li>Procesos sancionatorios y auditorías socioambientales</li><li>Seguridad industrial y salud ocupacional</li></ul>
+            <a class="link-arrow" href="servicios.html#seguimiento">Ver servicios <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="linea" tabindex="0">
+        <!-- el loro con la cara arriba a la derecha (zona libre de texto); object-position la mantiene a la vista -->
+        <img class="linea__img" src="assets/img/lineas/ecosistemica-loro-1000.webp" srcset="assets/img/lineas/ecosistemica-loro-640.webp 640w, assets/img/lineas/ecosistemica-loro-1000.webp 1000w" sizes="(min-width: 900px) 45vw, 100vw" width="1000" height="1000" loading="lazy" decoding="async" style="object-position:66% 0%" alt="Loro verde registrado durante un monitoreo de aves.">
+
+        <div class="linea__body">
+          <p class="linea__n">03</p>
+          <h3 class="linea__t">Gestión ecosistémica y sostenibilidad</h3>
+          <div class="linea__more">
+            <p>Obligaciones bióticas y acciones de sostenibilidad con beneficio real en el territorio, alineadas con los Objetivos de Desarrollo Sostenible.</p>
+            <ul><li>Compensación del medio biótico e inversión forzosa del 1 %</li><li>Servicios ecosistémicos, restauración ecológica y conservación</li><li>Cambio climático, huella de carbono y economía circular</li><li>Gobernanza y seguridad alimentaria</li></ul>
+            <a class="link-arrow" href="servicios.html#sostenibilidad">Ver servicios <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="linea" tabindex="0">
+        <img class="linea__img" src="assets/img/lineas/abandono-900.webp" srcset="assets/img/lineas/abandono-600.webp 600w, assets/img/lineas/abandono-900.webp 900w" sizes="(min-width: 900px) 40vw, 100vw" width="900" height="1200" loading="lazy" decoding="async" alt="Vista con dron de una plataforma en desmantelamiento dentro de una sabana inundable.">
+        <div class="linea__body">
+          <p class="linea__n">04</p>
+          <h3 class="linea__t">Abandono y desmantelamiento</h3>
+          <div class="linea__more">
+            <p>Cierre técnico de obligaciones, expedientes y activos, con evidencia verificable.</p>
+            <ul><li>Planes de desmantelamiento y abandono</li><li>Identificación temprana de obligaciones y pasivos</li><li>Rehabilitación y entrega de áreas intervenidas</li><li>Trazabilidad documental del cierre</li></ul>
+            <a class="link-arrow" href="servicios.html#abandono">Ver servicios <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Video institucional: arranca solo (sin sonido) al entrar en pantalla; controles del navegador para adelantar o atrasar ================= -->
+<section class="video-sec" id="video" aria-labelledby="video-title">
+  <div class="wrap video-sec__grid">
+    <div class="video-sec__text">
+      <p class="eyebrow" data-reveal>GEOTEC en dos minutos</p>
+      <h2 class="h2" id="video-title" data-reveal style="--d:80ms">Reinventarse no es empezar de cero.</h2>
+      <p class="video-sec__p" data-reveal style="--d:160ms">Así acompañamos cada proyecto en sus cuatro etapas (viabilizar, acompañar, sostener y cerrar) para que nuestros clientes decidan con solidez, anticipen riesgos y demuestren su cumplimiento ambiental.</p>
+    </div>
+    <figure class="player" data-player data-sd="video">
+      <video controls muted playsinline loop preload="none" width="1080" height="1080"
+             poster="assets/video/geotec-institucional-inicio.webp"
+             data-poster-quieto="assets/video/geotec-institucional-poster.webp"
+             aria-label="Video institucional de GEOTEC Ingeniería, 1 minuto 58 segundos. Arranca sin sonido.">
+        <source src="assets/video/geotec-institucional.mp4" data-src-movil="assets/video/geotec-institucional-720.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= Ubicación ================= -->
+<section class="sec ubicacion" id="ubicacion" aria-labelledby="ubi-title">
+  <div class="wrap ubi__grid">
+    <div class="ubi__card" data-reveal>
+      <p class="eyebrow">Dónde estamos</p>
+      <h2 class="h2" id="ubi-title">Sede Bogotá</h2>
+      <img class="ubi__photo" src="assets/img/nosotros/sede-fachada-800.webp" srcset="assets/img/nosotros/sede-fachada-800.webp 800w, assets/img/nosotros/sede-fachada-1200.webp 1200w" sizes="(min-width: 960px) 34vw, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Edificio de la sede de GEOTEC en la Carrera 15 con calle 92, Bogotá.">
+      <address class="ubi__address">Carrera 15 n.º 92-29, oficina 405<br>Bogotá D.C., Colombia</address>
+      <ul class="ubi__list">
+        <li><span>Correo</span><a href="mailto:comercial@geotecingenieria.com">comercial@geotecingenieria.com</a></li>
+        <li><span>Teléfono</span><a href="tel:+573187070358">+57 318 707 0358</a></li>
+      </ul>
+      <a class="btn btn--ink" href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrera%2015%20%2392-29%2C%20Bogot%C3%A1%2C%20Colombia" target="_blank" rel="noopener">Cómo llegar <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="ubi__map" data-map data-src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3976.5368387111807!2d-74.0523319!3d4.6763271!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a92a1273649%3A0xd94ba5f93a5f7432!2sCra.%2015%20%2392-29%2C%20Bogot%C3%A1%2C%20Colombia!5e0!3m2!1ses!2sco!4v1695149484262!5m2!1ses!2sco" data-reveal style="--d:120ms">
+      <p class="ubi__map-wait">Cargando mapa…</p>
+      <noscript><iframe title="Mapa de la sede de GEOTEC en Bogotá" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3976.5368387111807!2d-74.0523319!3d4.6763271!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a92a1273649%3A0xd94ba5f93a5f7432!2sCra.%2015%20%2392-29%2C%20Bogot%C3%A1%2C%20Colombia!5e0!3m2!1ses!2sco!4v1695149484262!5m2!1ses!2sco" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></noscript>
+    </div>
+  </div>
+</section>
+
+</div><!-- /.after-hero -->
+</main>
+
+<!-- ================= Pie de página ================= -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="logo logo--footer" href="#inicio" aria-label="GEOTEC Ingeniería Ltda., volver al inicio">
+        <img class="logo__iso" src="assets/img/iso-blanco.png" width="77" height="99" alt="">
+        <img class="logo__word" src="assets/img/word-blanco.png" width="419" height="101" alt="">
+      </a>
+      <p class="footer__claim">Ingeniería que convierte complejidad en decisiones confiables.</p>
+      <address class="footer__address">Carrera 15 n.º 92-29, oficina 405 · Bogotá D.C., Colombia<br><a href="mailto:comercial@geotecingenieria.com">comercial@geotecingenieria.com</a> · <a href="tel:+573187070358">+57 318 707 0358</a></address>
+    </div>
+    <nav class="footer__col" aria-label="Mapa del sitio">
+      <p class="footer__k">GEOTEC</p>
+      <ul>
+        <li><a href="#inicio" aria-current="page">Nosotros</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="novedades.html">Novedades y eventos</a></li><li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="footer__col" aria-label="Políticas">
+      <p class="footer__k">Políticas</p>
+      <ul>
+        <li><a href="docs/politica-integral.pdf" target="_blank" rel="noopener">Política integral</a></li>
+        <li><a href="docs/politica-seguridad-vial.pdf" target="_blank" rel="noopener">Seguridad vial</a></li>
+        <li><a href="docs/politica-no-alcohol-no-drogas.pdf" target="_blank" rel="noopener">No alcohol y no drogas</a></li>
+        <li><a href="docs/politica-desconexion-laboral.pdf" target="_blank" rel="noopener">Desconexión laboral</a></li>
+        <li><a href="docs/mapa-de-procesos.pdf" target="_blank" rel="noopener">Mapa de procesos</a></li>
+      </ul>
+    </nav>
+    <div class="footer__col footer__social">
+      <p class="footer__k">Síganos</p>
+      <ul class="footer__qr">
+        <li>
+          <a href="https://www.linkedin.com/company/geotec-ingenieria-ltda/" target="_blank" rel="noopener">
+            <img src="assets/img/redes/qr-linkedin.png" width="96" height="96" loading="lazy" alt="Código QR del LinkedIn de GEOTEC Ingeniería">
+            <span>LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/geotecingenieria/" target="_blank" rel="noopener">
+            <img src="assets/img/redes/qr-instagram.png" width="96" height="96" loading="lazy" alt="Código QR del Instagram @geotecingenieria">
+            <span>Instagram</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>ISO 9001 · ISO 14001 · ISO 45001 · Certificación LL-C</p>
+    <p>© 2026 GEOTEC Ingeniería Ltda. Todos los derechos reservados.</p>
+    <p>Soluciones hoy. Futuro sostenible.</p>
+  </div>
+</footer>
+
+<!-- ================= Contacto flotante (WhatsApp / correo) ================= -->
+<div class="fab" data-fab>
+  <div class="fab__menu" id="fab-menu" hidden>
+    <a class="fab__item" href="#" data-whatsapp aria-disabled="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.6 13l-.3-.2-2.4.6.6-2.3-.2-.4A7 7 0 0 1 12 5zm-2.9 3.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.4-.4-.4-.6-.4h-.5z"/></svg>
+      <span>WhatsApp<small>Número por confirmar</small></span>
+    </a>
+    <a class="fab__item" href="mailto:comercial@geotecingenieria.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.1 8-5.1V7H4zm16 2.8-7.5 4.8a1 1 0 0 1-1 0L4 9.8V17h16V9.8z"/></svg>
+      <span>Correo<small>comercial@geotecingenieria.com</small></span>
+    </a>
+  </div>
+  <button class="fab__btn" type="button" aria-expanded="false" aria-controls="fab-menu" aria-label="Contactar a GEOTEC por WhatsApp o correo">
+    <svg class="fab__i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4.4 3.3A1 1 0 0 1 3 20.5V6a2 2 0 0 1 1-2zm3 6.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg>
+    <svg class="fab__i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4L12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
+  </button>
+</div>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
