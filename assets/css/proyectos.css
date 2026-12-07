@@ -1,26 +1,10 @@
-/* =====================================================================
-   GEOTEC Ingeniería · Proyectos
-   Estilos propios de proyectos.html. Se carga después de main.css y usa sus
-   tokens. La cabecera oscura (.pg-hero, .migas), las píldoras (.chips) y la
-   tarjeta de cierre (.cta-fin) son comunes y viven en main.css.
-   ===================================================================== */
-
-/* =====================================================================
-   1. Cabecera: texto a la izquierda, acceso a la biblioteca a la derecha
-   ===================================================================== */
 .pj-hero__grid{display:grid;gap:clamp(28px,4vw,40px);align-items:end}
 .biblio{padding:clamp(22px,3vw,32px);border:1px solid rgb(243 242 234 / .2);border-radius:var(--r-card);background:rgb(243 242 234 / .05)}
 .biblio__k{display:flex;align-items:center;gap:10px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amarillo)}
 .biblio__k::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--amarillo)}
 .biblio__t{margin-top:12px;font-weight:300;font-size:clamp(24px,2.4vw,32px);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
 .biblio__p{margin:12px 0 22px;font-size:16px;line-height:1.55;color:var(--niebla)}
-@media (min-width:960px){.pj-hero__grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);column-gap:clamp(48px,6vw,80px)}}
-
-/* =====================================================================
-   2. Casos de éxito en carrusel: una diapositiva por caso, foto con el
-   indicador encima y, al lado, desafío, intervención y resultado
-   (controles y barra .carr-* en main.css)
-   ===================================================================== */
+@media (min-width:960px){.pj-hero__grid:has(> .biblio){grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);column-gap:clamp(48px,6vw,80px)}}
 .casos__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:clamp(20px,2.4vw,28px)}
 .casos__head .sec__head{margin-bottom:0}
 .casos__barra{margin-bottom:18px}
@@ -29,7 +13,6 @@
 .caso__media{position:relative;min-height:300px;aspect-ratio:4/3;overflow:hidden;background:var(--grafito)}
 .caso__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .caso__media::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgb(26 28 23 / .92) 0%,rgb(26 28 23 / .55) 38%,rgb(26 28 23 / 0) 68%)}
-/* indicador sobre la foto */
 .caso__kpi{position:absolute;right:0;bottom:0;left:0;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:clamp(20px,2.6vw,30px);color:var(--hueso)}
 .caso__etapa{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid rgb(243 242 234 / .35);border-radius:var(--r-pill);background:rgb(26 28 23 / .35);font:500 12px/1.2 var(--f-mono);letter-spacing:.06em;text-transform:uppercase}
 .caso__etapa::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amarillo)}
@@ -46,24 +29,10 @@
 .caso__valor{margin-top:auto;padding-left:14px;border-left:3px solid var(--amarillo);font-size:16px;line-height:1.5}
 .caso__valor span{display:block;margin-bottom:2px;font:500 11px/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--texto-3)}
 @media (min-width:960px){
-  .caso{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}
-  .caso__media{aspect-ratio:auto;min-height:100%}
-  /* etiqueta a la izquierda y texto a la derecha, para que la ficha no crezca tanto */
-  .caso__dir > div{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px}
-  .caso__dir dd{font-size:15px}
-  .caso__dir dt{margin:2px 0 0}
+.caso{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}
+.caso__media{aspect-ratio:auto;min-height:100%}
+.caso__dir > div{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px}
+.caso__dir dd{font-size:15px}
+.caso__dir dt{margin:2px 0 0}
 }
-
-/* =====================================================================
-   3. Testimonios (espacios por confirmar: borde punteado y etiqueta)
-   ===================================================================== */
-.testi__grid{display:grid;gap:14px}
-.testi{display:flex;flex-direction:column;gap:16px;margin:0;padding:clamp(22px,3vw,30px);border:1px solid var(--linea-clara);border-radius:var(--r-card);background:var(--blanco)}
-.testi--pendiente{border:1px dashed #A2A69B;background:transparent}
-.testi__estado{align-self:flex-start;padding:5px 10px;border-radius:var(--r-pill);background:rgb(26 28 23 / .06);font:500 11px/1.2 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--gris-marca)}
-.testi__q{position:relative;margin:0;padding-top:30px}
-.testi__q::before{content:"\201C";position:absolute;left:-2px;top:-10px;font-weight:300;font-size:64px;line-height:1;color:var(--amarillo-osc)}
-.testi__q p{font-weight:300;font-size:clamp(18px,1.6vw,21px);line-height:1.45;color:var(--gris-marca)}
-.testi__autor{margin-top:auto;padding-top:14px;border-top:1px solid var(--linea-clara);font-size:15px;font-weight:500;line-height:1.4}
-.testi__autor span{display:block;margin-top:2px;font-weight:400;font-size:14px;color:var(--texto-3)}
-@media (min-width:900px){.testi__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#casos + .cta-fin{padding-top:0}

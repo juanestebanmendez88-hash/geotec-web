@@ -1,23 +1,8 @@
-/* =====================================================================
-   GEOTEC Ingeniería · Novedades y eventos
-   Estilos propios de novedades.html. Se carga después de main.css y usa sus
-   tokens. La banda oscura (.pg-hero) y la tarjeta de cierre (.cta-fin) son
-   comunes y viven en main.css.
-   La página es un solo carrusel de eventos y novedades con fotos
-   (referencia de estructura: "Próximos eventos" de salgo.com.co).
-   ===================================================================== */
-/* sin JS: no hay estado, calendario ni filtros; la fila se recorre con el desplazamiento del navegador
-   (los controles y la barra del carrusel los oculta main.css) */
 html:not(.js) [data-estado],html:not(.js) [data-ics],html:not(.js) .nv-tabs{display:none}
-
-/* =====================================================================
-   Cabecera del carrusel: título, contador y controles (.carr-* en main.css)
-   ===================================================================== */
 .nv{padding-bottom:clamp(48px,6vw,80px)}
 .nv .eyebrow{margin-bottom:12px;color:var(--niebla)}
 .nv__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px}
 .nv__t{font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
-
 .nv__barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin:clamp(22px,3vw,30px) 0 18px}
 .nv__progreso{margin-bottom:18px}
 .nv-tabs{display:flex;flex-wrap:wrap;gap:8px}
@@ -25,38 +10,26 @@ html:not(.js) [data-estado],html:not(.js) [data-ics],html:not(.js) .nv-tabs{disp
 .nv-tabs button:hover{border-color:var(--hueso)}
 .nv-tabs button[aria-pressed="true"]{border-color:var(--amarillo);background:var(--amarillo);color:var(--grafito)}
 .nv__fecha{font:500 12px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--niebla)}
-
-/* =====================================================================
-   Pista y tarjetas: 1 tarjeta y un poco de la siguiente en móvil, 2 en tableta, 3 en escritorio
-   ===================================================================== */
 .nv-pista{padding-bottom:4px;border-radius:var(--r-card)}
 .nv-card{flex:0 0 86%;display:flex;flex-direction:column;border:1px solid rgb(243 242 234 / .12);border-radius:var(--r-card);overflow:hidden;background:var(--grafito-2);transition:border-color .3s var(--ease),opacity .3s}
 .nv-card:hover,.nv-card:focus-within{border-color:rgb(253 208 0 / .55)}
 .nv-card[data-momento="realizado"]{opacity:.6}
 @media (min-width:700px){.nv-card{flex-basis:calc((100% - 16px) / 2)}}
 @media (min-width:1100px){.nv-card{flex-basis:calc((100% - 32px) / 3)}}
-
 .nv-card__img{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--linea-osc)}
 .nv-card__img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease-out)}
 .nv-card:hover .nv-card__img img{transform:scale(1.05)}
-/* fecha en una etiqueta amarilla sobre la foto */
 .nv-card__fecha{position:absolute;left:14px;top:14px;display:flex;flex-direction:column;gap:3px;padding:9px 12px 8px;border-radius:var(--r-ui);background:var(--amarillo);color:var(--grafito);box-shadow:0 8px 20px -10px rgb(0 0 0 / .6)}
 .nv-card__fecha b{font-weight:500;font-size:21px;line-height:1;letter-spacing:-.01em}
 .nv-card__fecha span{font:500 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
-/* crédito de la foto (licencias libres de Wikimedia Commons: autor y licencia visibles) */
 .nv-card__credito{position:absolute;right:0;bottom:0;left:0;padding:22px 12px 8px;background:linear-gradient(0deg,rgb(26 28 23 / .75),rgb(26 28 23 / 0));font:500 10px/1.4 var(--f-mono);letter-spacing:.03em;text-align:right;color:rgb(243 242 234 / .85)}
 .nv-card__credito a{color:inherit;text-underline-offset:2px}
 .nv-card__credito a:hover{color:var(--amarillo)}
-
-/* portada gráfica de las novedades (sin foto): textura topográfica y el motivo web del manual
-   (p. 22: franjas diagonales verde · amarillo oscuro · amarillo) */
 .nv-portada{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:20px;background:var(--grafito) url("../img/topo-oscuro.svg") center/cover no-repeat}
-/* las franjas salen de la esquina inferior derecha y se inclinan hacia afuera: nunca tocan el texto (máx. 58 % del ancho) */
 .nv-portada::before{content:"";position:absolute;top:0;bottom:0;right:12%;width:24%;background:linear-gradient(90deg,var(--verde) 0 33.4%,var(--amarillo-osc) 33.4% 66.7%,var(--amarillo) 66.7% 100%);transform:skewX(-30deg);transform-origin:bottom right}
 .nv-portada--verde::before{background:linear-gradient(90deg,var(--amarillo) 0 33.4%,var(--amarillo-osc) 33.4% 66.7%,var(--verde) 66.7% 100%)}
 .nv-portada__k{position:relative;max-width:58%;font:500 11px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amarillo)}
 .nv-portada__t{position:relative;max-width:58%;font-weight:300;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-.02em;color:var(--hueso);text-wrap:balance}
-
 .nv-card__body{display:flex;flex:1;flex-direction:column;gap:10px;padding:20px 20px 18px}
 .nv-card__meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font:500 12px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--niebla)}
 .nv-card__tipo{color:var(--amarillo)}

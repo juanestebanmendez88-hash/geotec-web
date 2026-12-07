@@ -13,46 +13,43 @@
 <meta property="og:site_name" content="GEOTEC Ingeniería">
 <meta property="og:title" content="GEOTEC Ingeniería | Consultoría ambiental en Colombia desde 2000">
 <meta property="og:description" content="Ingeniería que convierte complejidad en decisiones confiables: estudios, cumplimiento, sostenibilidad y cierre de proyectos.">
-<meta property="og:image" content="assets/img/og-geotec.jpg">
+<meta property="og:url" content="https://www.geotecingenieria.com/">
+<meta property="og:image" content="https://www.geotecingenieria.com/assets/img/og-geotec.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Profesionales de GEOTEC recorren una sabana inundable durante un trabajo de campo.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="assets/img/favicons/apple-touch-icon.png">
-
-<!-- Antes de pintar: decidir si se muestra el preámbulo (solo la primera vez por sesión y sin "reducir movimiento"). -->
-<script>
-  document.documentElement.classList.add('js');
-  try {
-    if (sessionStorage.getItem('geotec-intro') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.documentElement.classList.add('sin-intro');
-    }
-  } catch (e) { document.documentElement.classList.add('sin-intro'); }
-  // Seguridad: si main.js no se ejecuta, el preámbulo no puede dejar la página tapada.
-  setTimeout(function () { if (!window.GEOTEC_JS) document.documentElement.classList.add('sin-intro'); }, 4000);
-</script>
-
-<!-- Google Tag Manager: la web actual usa el contenedor GTM-MBZMQ6ST. Se activa al publicar (no en el prototipo). -->
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Mono:wght@400;500&display=swap">
+<script>document.documentElement.classList.add('js');
+try {
+if (sessionStorage.getItem('geotec-intro') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+document.documentElement.classList.add('sin-intro');
+}
+} catch (e) { document.documentElement.classList.add('sin-intro'); }
+setTimeout(function () { if (!window.GEOTEC_JS) document.documentElement.classList.add('sin-intro'); }, 4000);</script>
+<link rel="preload" href="assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/roboto-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/webp" href="assets/img/hero/trayectoria-1920.webp"
       imagesrcset="assets/img/hero/trayectoria-1280.webp 1280w, assets/img/hero/trayectoria-1920.webp 1920w, assets/img/hero/trayectoria-2560.webp 2560w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
 <link rel="preload" as="image" type="image/webp" href="assets/img/hero/trayectoria-v-720.webp"
       imagesrcset="assets/img/hero/trayectoria-v-720.webp 720w, assets/img/hero/trayectoria-v-1080.webp 1080w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
-<link rel="stylesheet" href="assets/css/main.css">
-
+<link rel="stylesheet" href="assets/css/main.css?v=62771b2fe4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.geotecingenieria.com/#organizacion",
   "name": "GEOTEC Ingeniería Ltda.",
   "url": "https://www.geotecingenieria.com/",
-  "logo": "https://www.geotecingenieria.com/assets/img/word-gris.png",
+  "logo": "https://www.geotecingenieria.com/assets/img/logo-gris.png",
   "foundingDate": "2000",
   "email": "comercial@geotecingenieria.com",
+  "telephone": "+57 318 707 0358",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Carrera 15 No. 92-29, oficina 405",
+    "streetAddress": "Carrera 15 n.º 92-29, oficina 405",
     "addressLocality": "Bogotá",
     "addressRegion": "Bogotá D.C.",
     "addressCountry": "CO"
@@ -66,13 +63,9 @@
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-
-<!-- ================= Preámbulo: isotipo girando mientras carga la página (solo la primera visita de la sesión) ================= -->
 <div class="intro" data-intro>
   <div class="intro__loader" aria-hidden="true"><img src="assets/img/iso-gris.png" width="77" height="99" alt=""></div>
 </div>
-
-<!-- ================= Navegación ================= -->
 <header class="site-nav" data-nav>
   <nav class="nav wrap" aria-label="Principal">
     <a class="logo" href="#inicio" aria-label="GEOTEC Ingeniería Ltda., ir al inicio">
@@ -96,10 +89,7 @@
     <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
   </nav>
 </header>
-
 <main id="contenido">
-
-<!-- ================= Hero: cinco capítulos que siguen el ciclo de vida ================= -->
 <section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Lo que hace GEOTEC" data-hero>
   <div class="hero__stage" data-sd="hero-stage">
     <div class="hero__slides">
@@ -134,13 +124,11 @@
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__shade" data-sd="hero-shade" aria-hidden="true"></div>
   </div>
-
   <div class="hero__content wrap" data-sd="hero-content">
     <h1 class="sr-only">GEOTEC Ingeniería · Consultoría ambiental en Colombia desde 2000</h1>
     <div class="hero__captions">
       <div class="cap is-active" data-cap>
         <p class="cap__t"><span>Más de 26 años de trayectoria en consultoría ambiental</span></p>
-        <!-- subtítulos en formato "Item · Item": el espacio duro antes del punto evita que una línea empiece con "·" -->
         <p class="cap__s">Hidrocarburos&nbsp;· Minería&nbsp;· Energías alternativas&nbsp;· Infraestructura</p>
       </div>
       <div class="cap" data-cap aria-hidden="true">
@@ -165,7 +153,6 @@
       <a class="btn btn--ghost-dark" href="proyectos.html">Ver proyectos</a>
     </div>
   </div>
-
   <div class="hero__bar wrap" data-sd="hero-content">
     <div class="hero__ctrl">
       <button type="button" class="hero__btn" data-prev aria-label="Imagen anterior">
@@ -181,11 +168,7 @@
     </div>
   </div>
 </section>
-
-<!-- Todo lo que sigue sube sobre el hero como una cortina -->
 <div class="after-hero">
-
-<!-- ================= Nosotros ================= -->
 <section class="sec nosotros" id="nosotros" aria-labelledby="nosotros-title">
   <div class="wrap nosotros__grid">
     <div class="nosotros__text">
@@ -197,8 +180,6 @@
         <p class="sectores__p">Con una trayectoria consolidada en hidrocarburos, minería, energías alternativas e infraestructura.</p>
       </div>
     </div>
-    <!-- Molino: fotos del trabajo de GEOTEC dentro de las aspas del isotipo (versión del componente guardado, sin tarjetas).
-         Las fotos se cargan al acercarse (data-href); sin JS quedan las aspas de color. -->
     <figure class="nosotros__molino molino" data-molino data-reveal style="--d:120ms">
       <div class="molino__giro" data-sd="molino">
         <svg viewBox="0 0 840 840" role="img" aria-labelledby="molino-t">
@@ -225,8 +206,6 @@
     </figure>
   </div>
 </section>
-
-<!-- ================= Experiencia y trayectoria (informe técnico con desplazamiento) ================= -->
 <section class="sec trayectoria" id="trayectoria" aria-labelledby="tray-title">
   <div class="wrap">
     <header class="sec__head">
@@ -234,7 +213,6 @@
       <h2 class="h2" id="tray-title" data-reveal style="--d:80ms">26 años de trabajo que se miden en resultados.</h2>
       <p class="sec__sub" data-reveal style="--d:160ms">Cifras consolidadas en estudios, gestión regulatoria y relacionamiento territorial en proyectos de hidrocarburos, minería, energías alternativas e infraestructura.</p>
     </header>
-
     <div class="tray" data-tray>
       <div class="tray__visual" aria-hidden="true">
         <div class="tray__frame">
@@ -248,7 +226,6 @@
         </div>
         <div class="tray__years"><span>2000</span><span class="tray__years-line"><span data-tray-years></span></span><span>2026</span></div>
       </div>
-
       <ol class="tray__list" data-tray-list>
         <li class="tray__row is-active" data-tray-row data-caption="Monitoreo de primates · caracterización biótica">
           <p class="tray__tag">Viabilizar</p>
@@ -276,7 +253,7 @@
           <p class="tray__num" data-count="5000" data-prefix="+">+5.000</p>
           <h3 class="tray__label">Actos administrativos atendidos</h3>
           <p class="tray__desc">Respuesta técnica y jurídica oportuna ante la autoridad ambiental.</p>
-          <img class="tray__inline" src="assets/img/trayectoria/actos-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Profesional de GEOTEC trabajando en la gestión documental de expedientes.">
+          <img class="tray__inline" src="assets/img/trayectoria/actos-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Profesional de GEOTEC trabaja en una hoja de cálculo de gestión regulatoria.">
         </li>
         <li class="tray__row" data-tray-row data-caption="Seguimiento en campo">
           <p class="tray__tag">Acompañar</p>
@@ -294,14 +271,11 @@
         </li>
       </ol>
     </div>
-
     <div class="tray__cta" data-reveal>
       <a class="btn btn--ink" href="proyectos.html">Ver proyectos <span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
-
-<!-- ================= Con quién trabajamos ================= -->
 <section class="sec clientes" id="clientes" aria-labelledby="clientes-title">
   <div class="wrap">
     <header class="sec__head">
@@ -311,9 +285,6 @@
     </header>
   </div>
   <div class="marquee" data-reveal style="--d:200ms">
-    <!-- Etiquetas por sector: las del sitio (hidrocarburos, minería, energías alternativas, infraestructura y
-         sector público, más industria) y "Abandono y desmantelamiento", que el Corporate Book (p. 4) usa como
-         grupo de clientes y el usuario pidió conservar. -->
     <div class="marquee__row" style="--dur:58s">
       <div class="marquee__inner">
         <ul class="marquee__list">
@@ -378,8 +349,6 @@
     </div>
   </div>
 </section>
-
-<!-- ================= ¿Por qué confiar en nosotros? ================= -->
 <section class="sec sec--white confianza" id="confianza" aria-labelledby="conf-title">
   <div class="wrap">
     <header class="sec__head">
@@ -387,11 +356,10 @@
       <h2 class="h2" id="conf-title" data-reveal style="--d:80ms">Está eligiendo certeza.</h2>
       <p class="sec__sub" data-reveal style="--d:160ms">Un solo equipo que articula conocimiento, estrategia e implementación, con herramientas propias para decidir mejor.</p>
     </header>
-
     <div class="conf__cards">
       <article class="conf-card" id="innolab" data-reveal>
         <figure class="conf-card__media" data-curtain>
-          <img src="assets/img/confianza/innolab-1400.webp" srcset="assets/img/confianza/innolab-900.webp 900w, assets/img/confianza/innolab-1400.webp 1400w" sizes="(min-width: 960px) 48vw, 100vw" width="1400" height="933" loading="lazy" decoding="async" alt="Profesional de GEOTEC trabaja en una herramienta digital de gestión ambiental.">
+          <img src="assets/img/confianza/innolab-1400.webp" srcset="assets/img/confianza/innolab-900.webp 900w, assets/img/confianza/innolab-1400.webp 1400w" sizes="(min-width: 960px) 48vw, 100vw" width="1400" height="933" loading="lazy" decoding="async" alt="Profesional de GEOTEC programa una herramienta digital, con el código abierto en varias pantallas.">
           <figcaption class="photo-tag">InnoLab · Bogotá</figcaption>
         </figure>
         <p class="conf-card__k">Innovación</p>
@@ -403,15 +371,14 @@
       </article>
       <article class="conf-card" data-reveal style="--d:120ms">
         <figure class="conf-card__media" data-curtain>
-          <img src="assets/img/confianza/equipo-1400.webp" srcset="assets/img/confianza/equipo-900.webp 900w, assets/img/confianza/equipo-1400.webp 1400w" sizes="(min-width: 960px) 48vw, 100vw" width="1400" height="933" loading="lazy" decoding="async" alt="Equipo de GEOTEC trabajando en la sede de Bogotá.">
-          <figcaption class="photo-tag">Sede Bogotá</figcaption>
+          <img src="assets/img/confianza/equipo-1400.webp" srcset="assets/img/confianza/equipo-900.webp 900w, assets/img/confianza/equipo-1400.webp 1400w" sizes="(min-width: 960px) 48vw, 100vw" width="1400" height="933" loading="lazy" decoding="async" alt="Equipo de trabajo con casco y elementos de protección personal, reunido en campo antes de una jornada.">
+          <figcaption class="photo-tag">Trabajo en campo</figcaption>
         </figure>
         <p class="conf-card__k">Equipo</p>
         <h3 class="h3">Un solo equipo, todas las disciplinas</h3>
         <p class="conf-card__p">Especialistas ambientales, sociales, jurídicos y territoriales que trabajan de forma articulada para atender desafíos regulatorios, ambientales, sociales y operativos.</p>
       </article>
     </div>
-
     <ol class="certezas">
       <li data-reveal><span class="certezas__n">01</span><h3><span>Certeza</span> técnica</h3><p>26 años de experiencia aplicada.</p></li>
       <li data-reveal style="--d:70ms"><span class="certezas__n">02</span><h3><span>Certeza</span> operativa</h3><p>Conocimiento real de los activos y su dinámica.</p></li>
@@ -419,7 +386,6 @@
       <li data-reveal style="--d:210ms"><span class="certezas__n">04</span><h3><span>Certeza</span> documental</h3><p>Trazabilidad, calidad y tecnología aplicada.</p></li>
       <li data-reveal style="--d:280ms"><span class="certezas__n">05</span><h3><span>Certeza</span> regulatoria</h3><p>Soluciones defendibles ante la autoridad.</p></li>
     </ol>
-
     <div class="iso" data-reveal>
       <p class="iso__k">Sistema de gestión certificado</p>
       <ul class="iso__list"><li>ISO 9001</li><li>ISO 14001</li><li>ISO 45001</li></ul>
@@ -427,8 +393,6 @@
     </div>
   </div>
 </section>
-
-<!-- ================= Líneas de negocio ================= -->
 <section class="sec lineas" id="servicios" aria-labelledby="lineas-title">
   <div class="wrap">
     <header class="sec__head">
@@ -461,9 +425,7 @@
         </div>
       </article>
       <article class="linea" tabindex="0">
-        <!-- el loro con la cara arriba a la derecha (zona libre de texto); object-position la mantiene a la vista -->
         <img class="linea__img" src="assets/img/lineas/ecosistemica-loro-1000.webp" srcset="assets/img/lineas/ecosistemica-loro-640.webp 640w, assets/img/lineas/ecosistemica-loro-1000.webp 1000w" sizes="(min-width: 900px) 45vw, 100vw" width="1000" height="1000" loading="lazy" decoding="async" style="object-position:66% 0%" alt="Loro verde registrado durante un monitoreo de aves.">
-
         <div class="linea__body">
           <p class="linea__n">03</p>
           <h3 class="linea__t">Gestión ecosistémica y sostenibilidad</h3>
@@ -489,8 +451,6 @@
     </div>
   </div>
 </section>
-
-<!-- ================= Video institucional: arranca solo (sin sonido) al entrar en pantalla; controles del navegador para adelantar o atrasar ================= -->
 <section class="video-sec" id="video" aria-labelledby="video-title">
   <div class="wrap video-sec__grid">
     <div class="video-sec__text">
@@ -508,8 +468,6 @@
     </figure>
   </div>
 </section>
-
-<!-- ================= Ubicación ================= -->
 <section class="sec ubicacion" id="ubicacion" aria-labelledby="ubi-title">
   <div class="wrap ubi__grid">
     <div class="ubi__card" data-reveal>
@@ -529,11 +487,8 @@
     </div>
   </div>
 </section>
-
-</div><!-- /.after-hero -->
+</div>
 </main>
-
-<!-- ================= Pie de página ================= -->
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
@@ -581,17 +536,15 @@
   </div>
   <div class="wrap footer__bottom">
     <p>ISO 9001 · ISO 14001 · ISO 45001 · Certificación LL-C</p>
-    <p>© 2026 GEOTEC Ingeniería Ltda. Todos los derechos reservados.</p>
+    <p>© <span data-anio>2026</span> GEOTEC Ingeniería Ltda. Todos los derechos reservados.</p>
     <p>Soluciones hoy. Futuro sostenible.</p>
   </div>
 </footer>
-
-<!-- ================= Contacto flotante (WhatsApp / correo) ================= -->
 <div class="fab" data-fab>
   <div class="fab__menu" id="fab-menu" hidden>
-    <a class="fab__item" href="#" data-whatsapp aria-disabled="true">
+    <a class="fab__item" href="https://wa.me/573187070358" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.6 13l-.3-.2-2.4.6.6-2.3-.2-.4A7 7 0 0 1 12 5zm-2.9 3.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.4-.4-.4-.6-.4h-.5z"/></svg>
-      <span>WhatsApp<small>Número por confirmar</small></span>
+      <span>WhatsApp<small>+57 318 707 0358</small></span>
     </a>
     <a class="fab__item" href="mailto:comercial@geotecingenieria.com">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.1 8-5.1V7H4zm16 2.8-7.5 4.8a1 1 0 0 1-1 0L4 9.8V17h16V9.8z"/></svg>
@@ -603,9 +556,7 @@
     <svg class="fab__i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4L12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
   </button>
 </div>
-
 <div class="toast" role="status" aria-live="polite" data-toast></div>
-
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=9769e285f4" defer></script>
 </body>
 </html>

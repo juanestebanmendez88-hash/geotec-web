@@ -1,0 +1,5 @@
+# GEOTEC Ingeniería · https://www.geotecingenieria.com/
+User-agent: *
+Allow: /
+
+Sitemap: https://www.geotecingenieria.com/sitemap.xml
